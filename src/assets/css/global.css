@@ -1,0 +1,143 @@
+:root {
+  --hunter-green: #355e3b;
+  --soft-beige: #f2ebdd;
+  --snow: #f7f9f9;
+  --red: #b83a2e;
+  --amber: #fbefcf;
+  --blue: #e3edf9;
+  --red-soft: #f7e3e0;
+  --green-dark: #1f3824;
+  --green-hover: #2b4d30;
+  --green-mute: #5f7463;
+  --green-soft: #dce6da;
+  --beige-deep: #e3d9c6;
+
+  --font-display: 'Outfit', sans-serif;
+  --font-body: 'Plus Jakarta Sans', sans-serif;
+
+  /* Caption */
+  --text-caption-size: 12px;
+  --text-caption-lineheight: 16px;
+}
+
+/* -----------------------------------Text----------------------------------- */
+
+.text-display {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 44px;
+  line-height: 50px;
+}
+
+/* Heading 1 */
+.text-h1 {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 26px;
+  line-height: 32px;
+}
+
+/* Heading 2 */
+.text-h2 {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 19px;
+  line-height: 26px;
+}
+
+.text-number {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 30px;
+  line-height: 36px;
+}
+
+.text-body {
+  font-family: var(--font-body);
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 22px;
+}
+.text-body-strong {
+  font-family: var(--font-body);
+  font-weight: 600;
+  font-size: 14px;
+  line-height: 22px;
+}
+
+.text-caption {
+  font-family: var(--font-body);
+  font-weight: 500;
+  font-size: 12px;
+  line-height: 16px;
+}
+
+/* -----------------------------------Buttons----------------------------------- */
+button {
+  border-radius: 10px;
+  padding: 7px 15px;
+  border: none;
+}
+.primary-btn {
+  background-color: var(--hunter-green);
+  color: var(--snow);
+}
+
+.secondary-btn {
+  background-color: var(--snow);
+  color: var(--green-dark);
+  border: 1px solid var(--beige-deep);
+}
+
+.ghost-btn {
+  background-color: var(--snow);
+  color: var(--hunter-green);
+}
+
+.danger-btn {
+  background-color: var(--red-soft);
+  color: var(--red);
+}
+
+.small-btn {
+  border-radius: 8px;
+  padding: 5px 12px;
+}
+
+.disabled-btn {
+  background-color: var(--snow);
+  color: var(--green-mute);
+  padding: 7px 15px;
+  border: 1px solid var(--beige-deep);
+}
+
+/* -----------------------------------Badges----------------------------------- */
+.badge {
+  border-radius: 8px;
+  padding: 2px 10px;
+}
+.active-badge {
+  background-color: var(--green-soft);
+  color: var(--hunter-green);
+}
+
+.rejected-badge {
+  background-color: var(--red-soft);
+  color: var(--red);
+}
+
+.submitted-badge {
+  background-color: var(--blue);
+  color: #2e6db4;
+}
+
+.pending-badge {
+  background-color: var(--amber);
+  color: #8a5f00;
+}
+
+.inactive-badge {
+  background-color: var(--snow);
+  color: var(--green-mute);
+  border: 1px solid var(--beige-deep);
+}

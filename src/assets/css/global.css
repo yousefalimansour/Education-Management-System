@@ -100,6 +100,7 @@ button {
   border: none;
   font: inherit;
   cursor: pointer;
+  background-color: var(--snow);
 }
 .primary-btn {
   background-color: var(--hunter-green);

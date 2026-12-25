@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="../assets/css/student.css" />
+  </head>
+  <body>
+    <aside>
+      <h2 class="text-h2">
+        <img src="../assets/design-assets/icons/cap.png" id="tIcon" /> EduManage
+      </h2>
+
+      <ul id="menu" class="text-body">
+        <li><span>menu</span></li>
+
+        <a href="http://127.0.0.1:5500/src/student/dashboard.html"><li>
+          <img
+            src="../assets/design-assets/icons/dashboard.png"
+            class="icons"
+          />Dashboard
+        </li></a>
+
+        <a href="http://127.0.0.1:5500/src/student/course-catalog.html"><li>
+          <img
+            src="../assets/design-assets/icons/cap.png"
+            class="icons"
+          />Course catalog
+        </li></a>
+
+       <a href="http://127.0.0.1:5500/src/student/lesson.html"><li  id="selected">
+          <img src="../assets/design-assets/icons/book.png" class="icons" />My
+          courses
+        </li></a> 
+
+        <a href="http://127.0.0.1:5500/src/student/assignments.html"><li>
+          <img
+            src="../assets/design-assets/icons/assignment.png"
+            class="icons"
+          />Assignments
+        </li></a>
+
+        <a href="http://127.0.0.1:5500/src/student/exams.html"><li>
+          <img
+            src="../assets/design-assets/icons/exam.png"
+            class="icons"
+          />Exams
+        </li></a>
+
+        <a href="http://127.0.0.1:5500/src/student/grades.html"><li>
+          <img
+            src="../assets/design-assets/icons/trophy.png"
+            class="icons"
+          />Grades
+        </li></a>
+
+        <a href="http://127.0.0.1:5500/src/student/certificates.html"><li>
+          <img
+            src="../assets/design-assets/icons/certificate.png"
+            class="icons"
+          />Certificates
+        </li></a>
+        <a href="http://127.0.0.1:5500/src/student/notifications.html"><li>
+          <img
+            src="../assets/design-assets/icons/bell.png"
+            class="icons"
+          />Notifications
+        </li></a>
+        <a href=""><li>
+          <img
+            src="../assets/design-assets/icons/profile.png"
+            class="icons"
+          />Profile
+        </li></a>
+        <!-- logout btn -->
+        <li>
+          <button id="logout">
+            <img
+              src="../assets/design-assets/icons/shield.png"
+              class="icons"
+            />Log out
+          </button>
+        </li>
+      </ul>
+    </aside>
+
+    <main>
+      <ul id="mainheader">
+        <li>
+          <h1 class="text-h1 ">Course catalog</h1>
+          <p class="text-caption">Only published courses appear here</p>
+        </li>
+        <li>
+            <img src="../assets/design-assets/icons/bell.png" class="note" />
+        </li>
+        <li id="stdImg">
+          <img src="../assets/design-assets/icons/profile.png" class="icons" />
+        </li>
+        <li>
+          <h5>sara Ahmed</h5>
+          <p class="text-caption">student</p>
+        </li>
+      </ul>
+      </div>
+
+      <div id="crsbody">
+        <div id="cInfo">
+            <h2 class=".text-h2">Your progress</h2>
+        <div id="prog">
+            <div id="lessProg">
+            <div id="less"></div>
+        </div>
+        <span class="text-caption">42%</span>
+        </div>
+        <p class="text-caption">5 of 12 lessons completed</p>
+       <p class="text-body-strong">Module 1 · Getting started</p>
+       <div class="check"><img src="../assets/design-assets/icons/approved.png" class="check" ></div><span class="text-body">What is JavaScript?</span><br>
+       <div class="check"><img src="../assets/design-assets/icons/approved.png" class="check" ></div><span class="text-body">Variables and types</span><br>
+        
+       <div class="colored">
+        <div class="next">
+            <div class="innext"></div>
+        </div>
+       <span>Practice: your first script</span>
+       </div>
+       <br>
+       <div class="notnext">
+        </div>
+        <span>Operators and expressions</span>
+        <div class="timing">
+            <span class="text-caption">Module 2 · Functions and scope</span>
+            <span class="text-caption">4 lessons</span>
+        </div>
+        <div class="timing">
+            <span class="text-caption">Module 3 · Working with the DOM</span>
+            <span class="text-caption">4 lessons</span>
+        </div>
+      </div>
+      <div id="vidbody">
+        <div id="vidback">
+            <img src="../assets/design-assets/icons/video.png" id="vidimg">
+            <p>Video · 15 min</p>
+        </div>
+        <h2 class=".text-h2">Practice: your first script</h2>
+        <div class="badges">
+        <span class="submitted-badge bedge">Video</span>
+        <span class="pending-badge bedge">PDF</span>
+        <span class="inactive-badge bedge">15 min</span>
+        </div>
+        <p>Write a small script that asks for the user's name and prints a greeting. Use const and let, and log the result to the console. Watch the video first, then open the PDF and try the three exercises.</p>
+        <div class="resources">
+            <p>Resources</p>
+            <ul class="res">
+                <li><img src="../assets/design-assets/icons/assignment.png" class="icons"></li>
+                <li><p class="text-body-strong">Lesson slides (PDF) </p><p class="text-caption" >Opens in a new tab</p></li>
+                <li class="text-body-strong">Open</li>
+            </ul>
+            <br>
+
+            <ul class="res">
+               <li><img src="../assets/design-assets/icons/book.png" class="icons"></li> 
+                <li><p class="text-body-strong">MDN — JavaScript first steps </p><p class="text-caption">External link</p></li>
+                <li class="text-body-strong">Open</li>
+            </ul>
+        </div>
+        <div id="btns">
+        <button id="prev">Previous</button>
+        <button class="primary-btn comp">Mark as completed</button>
+        <button>Next lesson</button>
+        </div>
+        <div class="resources">
+            <ul class="res">
+               <li><img src="../assets/design-assets/icons/chat.png" class="icons"></li> 
+                <li><p class="text-h2">Ask a question</p></li>
+                <li class="text-caption">A TA usually replies within a day</li>
+            </ul>
+            <p class="text-body-strong">Your question</p>
+            <div class="que">
+            <div class="field">
+                <input type="text" id="msg" placeholder="Why do we use const instead of var?">
+            </div>
+            <button class="primary-btn comp">send</button> 
+            </div>
+            
+        </div>
+        
+    </div>
+      </div>
+    </main>
+  </body>
+</html>

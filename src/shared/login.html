@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sign in - EduManage</title>
+    <link rel="stylesheet" href="../assets/css/global.css">
+    <link rel="stylesheet" href="../assets/css/shared.css">
+</head>
+
+<body>
+    <main class="login-page">
+        <section class="login-intro">
+
+            <div class="brand">
+                <img src="../assets/design-assets/icons/cap.png" alt="">
+                <span>EduManage</span>
+            </div>
+            <div class="intro-img">
+                <img src="../assets/design-assets/illustration.png" alt="">
+            </div>
+
+            <div class="intro-content">
+                <h1 class="text-display">Learning, organized for every role.</h1>
+
+                <p>
+                    one place for admin,instructors,teaching assistants
+                    and students to run courses ,lessons ,assignments
+                    and exams
+                </p>
+                <div class="role-badges">
+                    <span class="badge">Admin</span>
+                    <span class="badge">Instructor</span>
+                    <span class="badge">Teaching Assistant</span>
+                    <span class="badge">Student</span>
+                </div>
+            </div>
+
+        </section>
+
+        <section class="login-panel">
+            <form id="login-form">
+                <div class="login-card">
+                    <div class="login-card-header">
+                        <h1 class="text-h1">Welcome back</h1>
+                        <p>Sign in with your account to open your dashboard</p>
+                    </div>
+                    <div class="login-fields">
+                        <div class="field">
+                            <label for="login-email">Email</label>
+                            <input name="email" type="email" id="login-email" autocomplete="email"
+                                placeholder="Enter your email" required>
+                        </div>
+                        <div class="field">
+                            <label for="login-password">Password</label>
+                            <input name="password" type="password" id="login-password" autocomplete="current-password"
+                                placeholder="Enter your password" required>
+                        </div>
+                        <p id="login-error" class="error-text" hidden>
+                            invalid email or password
+                        </p>
+                        <button type="submit" class="primary-btn">Sign in</button>
+
+                    </div>
+                </div>
+            </form>
+        </section>
+    </main>
+
+</body>
+
+</html>

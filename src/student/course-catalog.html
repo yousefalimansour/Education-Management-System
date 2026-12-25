@@ -4,7 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Document</title>
-    <link rel="stylesheet" href="stdStyle.css" />
+    <link rel="stylesheet" href="../assets/css/student.css" />
   </head>
   <body>
     <aside>
@@ -14,58 +14,66 @@
 
       <ul id="menu">
         <li><span>menu</span></li>
-        <li>
+
+        <a href="http://127.0.0.1:5500/src/student/dashboard.html"><li>
           <img
             src="../assets/design-assets/icons/dashboard.png"
             class="icons"
           />Dashboard
-        </li>
-        <li>
+        </li></a>
+
+        <a href="http://127.0.0.1:5500/src/student/course-catalog.html"><li id="selected">
           <img
             src="../assets/design-assets/icons/cap.png"
             class="icons"
           />Course catalog
-        </li>
-        <li>
+        </li></a>
+
+       <a href=""><li>
           <img src="../assets/design-assets/icons/book.png" class="icons" />My
           courses
-        </li>
-        <li>
+        </li></a> 
+
+        <a href="http://127.0.0.1:5500/src/student/assignments.html"><li>
           <img
             src="../assets/design-assets/icons/assignment.png"
             class="icons"
           />Assignments
-        </li>
-        <li>
+        </li></a>
+
+        <a href="http://127.0.0.1:5500/src/student/exams.html"><li>
           <img
             src="../assets/design-assets/icons/exam.png"
             class="icons"
           />Exams
-        </li>
-        <li>
+        </li></a>
+
+        <a href="http://127.0.0.1:5500/src/student/grades.html"><li>
           <img
             src="../assets/design-assets/icons/trophy.png"
             class="icons"
           />Grades
-        </li>
-        <li>
+        </li></a>
+
+        <a href="http://127.0.0.1:5500/src/student/certificates.html"><li>
           <img
             src="../assets/design-assets/icons/certificate.png"
             class="icons"
           />Certificates
-        </li>
-        <li>
+        </li></a>
+        <a href="http://127.0.0.1:5500/src/student/notifications.html"><li>
           <img
             src="../assets/design-assets/icons/bell.png"
             class="icons"
           />Notifications
-        </li>
-        <li>
+        </li></a>
+        <a href=""><li>
           <img
             src="../assets/design-assets/icons/profile.png"
             class="icons"
           />Profile
-        </li>
+        </li></a>
+        <!-- logout btn -->
         <li>
           <button id="logout">
             <img
@@ -84,9 +92,7 @@
           <p>Only published courses appear here</p>
         </li>
         <li>
-          <button class="note">
             <img src="../assets/design-assets/icons/bell.png" class="note" />
-          </button>
         </li>
         <li id="stdImg">
           <img src="../assets/design-assets/icons/profile.png" class="icons" />
@@ -106,13 +112,14 @@
         <li>Data</li>
         <li><button id="newest">Newest▾</button></li>
       </ul>
-
+<!-- courses -->
       <div id="courses">
-        <div class="cItem">
-          <img
+        <a href="http://127.0.0.1:5500/src/student/course-details.html"><div class="cItem">
+          <div class="imgback"><img
             src="../assets/design-assets/icons/book.png"
             class="crsImg"
-          /><br />
+          /></div>
+          <br>
           <div class="subInfo">
             <span class="subj">programming</span>
             <span>12 lesson</span>
@@ -124,47 +131,14 @@
             <li>Details</li>
             <li>Enrolled ✓</li>
           </ul>
-        </div>
-        <div class="cItem">
-          <img
-            src="../assets/design-assets/icons/book.png"
-            class="crsImg"
-          /><br />
-          <div class="subInfo">
-            <span class="subj">programming</span>
-            <span>12 lesson</span>
-          </div>
-          <h3>Introduction to JavaScript</h3>
-          <p>Mona Adel</p>
-          <ul id="crsInfo">
-            <li>12 seats left</li>
-            <li>Details</li>
-            <li>Enrolled ✓</li>
-          </ul>
-        </div>
-        <div class="cItem">
-          <img
-            src="../assets/design-assets/icons/book.png"
-            class="crsImg"
-          /><br />
-          <div class="subInfo">
-            <span class="subj">programming</span>
-            <span>12 lesson</span>
-          </div>
+        </div></a>
 
-          <h3>Introduction to JavaScript</h3>
-          <p>Mona Adel</p>
-          <ul id="crsInfo">
-            <li>12 seats left</li>
-            <li>Details</li>
-            <li>Enrolled ✓</li>
-          </ul>
-        </div>
-        <div class="cItem">
-          <img
+        <a href="http://127.0.0.1:5500/src/student/course-details.html"><div class="cItem">
+          <div class="imgback"><img
             src="../assets/design-assets/icons/book.png"
             class="crsImg"
-          /><br />
+          /></div>
+          <br>
           <div class="subInfo">
             <span class="subj">programming</span>
             <span>12 lesson</span>
@@ -176,7 +150,87 @@
             <li>Details</li>
             <li>Enrolled ✓</li>
           </ul>
-        </div>
+        </div></a>
+
+        <a href="http://127.0.0.1:5500/src/student/course-details.html"><div class="cItem">
+          <div class="imgback"><img
+            src="../assets/design-assets/icons/book.png"
+            class="crsImg"
+          /></div>
+          <br>
+          <div class="subInfo">
+            <span class="subj">programming</span>
+            <span>12 lesson</span>
+          </div>
+          <h3>Introduction to JavaScript</h3>
+          <p>Mona Adel</p>
+          <ul id="crsInfo">
+            <li>12 seats left</li>
+            <li>Details</li>
+            <li>Enrolled ✓</li>
+          </ul>
+        </div></a>
+
+        <a href="http://127.0.0.1:5500/src/student/course-details.html"><div class="cItem">
+          <div class="imgback"><img
+            src="../assets/design-assets/icons/book.png"
+            class="crsImg"
+          /></div>
+          <br>
+          <div class="subInfo">
+            <span class="subj">programming</span>
+            <span>12 lesson</span>
+          </div>
+          <h3>Introduction to JavaScript</h3>
+          <p>Mona Adel</p>
+          <ul id="crsInfo">
+            <li>12 seats left</li>
+            <li>Details</li>
+            <li>Enrolled ✓</li>
+          </ul>
+        </div></a>
+
+        <a href="http://127.0.0.1:5500/src/student/course-details.html"><div class="cItem">
+          <div class="imgback"><img
+            src="../assets/design-assets/icons/book.png"
+            class="crsImg"
+          /></div>
+          <br>
+          <div class="subInfo">
+            <span class="subj">programming</span>
+            <span>12 lesson</span>
+          </div>
+          <h3>Introduction to JavaScript</h3>
+          <p>Mona Adel</p>
+          <ul id="crsInfo">
+            <li>12 seats left</li>
+            <li>Details</li>
+            <li>Enrolled ✓</li>
+          </ul>
+        </div></a>
+
+        <a href="http://127.0.0.1:5500/src/student/course-details.html"><div class="cItem">
+          <div class="imgback"><img
+            src="../assets/design-assets/icons/book.png"
+            class="crsImg"
+          /></div>
+          <br>
+          <div class="subInfo">
+            <span class="subj">programming</span>
+            <span>12 lesson</span>
+          </div>
+          <h3>Introduction to JavaScript</h3>
+          <p>Mona Adel</p>
+          <ul id="crsInfo">
+            <li>12 seats left</li>
+            <li>Details</li>
+            <li>Enrolled ✓</li>
+          </ul>
+        </div></a>
+
+        
+
+        
       </div>
     </main>
   </body>

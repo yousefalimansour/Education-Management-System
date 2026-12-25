@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="../assets/css/student.css" />
+  </head>
+  <body>
+    <aside>
+      <h3>
+        <img src="../assets/design-assets/icons/cap.png" id="tIcon" /> EduManage
+      </h3>
+
+      <ul id="menu">
+        <li><span>menu</span></li>
+
+        <a href="http://127.0.0.1:5500/src/student/dashboard.html"><li>
+          <img
+            src="../assets/design-assets/icons/dashboard.png"
+            class="icons"
+          />Dashboard
+        </li></a>
+
+        <a href="http://127.0.0.1:5500/src/student/course-catalog.html"><li id="selected">
+          <img
+            src="../assets/design-assets/icons/cap.png"
+            class="icons"
+          />Course catalog
+        </li></a>
+
+       <a href=""><li>
+          <img src="../assets/design-assets/icons/book.png" class="icons" />My
+          courses
+        </li></a> 
+
+        <a href="http://127.0.0.1:5500/src/student/assignments.html"><li>
+          <img
+            src="../assets/design-assets/icons/assignment.png"
+            class="icons"
+          />Assignments
+        </li></a>
+
+        <a href="http://127.0.0.1:5500/src/student/exams.html"><li>
+          <img
+            src="../assets/design-assets/icons/exam.png"
+            class="icons"
+          />Exams
+        </li></a>
+
+        <a href="http://127.0.0.1:5500/src/student/grades.html"><li>
+          <img
+            src="../assets/design-assets/icons/trophy.png"
+            class="icons"
+          />Grades
+        </li></a>
+
+        <a href="http://127.0.0.1:5500/src/student/certificates.html"><li>
+          <img
+            src="../assets/design-assets/icons/certificate.png"
+            class="icons"
+          />Certificates
+        </li></a>
+        <a href="http://127.0.0.1:5500/src/student/notifications.html"><li>
+          <img
+            src="../assets/design-assets/icons/bell.png"
+            class="icons"
+          />Notifications
+        </li></a>
+        <a href=""><li>
+          <img
+            src="../assets/design-assets/icons/profile.png"
+            class="icons"
+          />Profile
+        </li></a>
+        <!-- logout btn -->
+        <li>
+          <button id="logout">
+            <img
+              src="../assets/design-assets/icons/shield.png"
+              class="icons"
+            />Log out
+          </button>
+        </li>
+      </ul>
+    </aside>
+
+    <main>
+        <ul id="mainheader">
+        <li>
+          <h3>Course catalog</h3>
+          <p>Only published courses appear here</p>
+        </li>
+        <li>
+            <img src="../assets/design-assets/icons/bell.png" class="note" />
+        </li>
+        <li id="stdImg">
+          <img src="../assets/design-assets/icons/profile.png" class="icons" /> 
+        </li>
+        <li>
+          <h5>Sara Ahmed</h5>
+          <p>student</p>
+        </li>
+      </ul>
+
+      <div id="crsbody">
+      <div id="details">
+        <div class="imgback">
+        <img src="../assets/design-assets/icons/idea.png" id="crsImg"></div>
+        <span class="subj">Design</span>
+        <span class="tags">Published</span>
+        <h2>UI Design Basics</h2>
+        <p>Learn layout, color, type and spacing. Each week</p>
+        <h3>What you will learn</h3>
+        <div class="mod">
+            <span class="tags">Module 1</span>
+            <h3>Getting started</h3>
+            <span class="les">4 lessons</span>
+        </div>
+        <div class="mod">
+            <span class="tags">Module 2</span>
+            <h3>Functions and scope</h3>
+            <span class="les">4 lessons</span>
+        </div>
+        <div class="mod">
+            <span class="tags">Module 3</span>
+            <h3>Working with the DOM</h3>
+            <span class="les">4 lessons</span>
+        </div>
+      </div>
+
+      <div id="cInfo">
+        <h3>Course info</h3>
+        <div id="insInfo">
+        <img src="../assets/design-assets/icons/profile.png" class="icons"/>
+        <div>
+            <h5>Karim Hassan</h5>
+            <p>Instructor · TA: Nour Samir</p>
+        </div>
+        </div>
+        <div class="timing">
+            <span>starts</span>
+            <span>Jan 05, 2027</span>
+        </div>
+        <div class="timing">
+            <span>Ends</span>
+            <span>Mar 30, 2027</span>
+        </div>
+        <div class="timing">
+            <span>Lessons</span>
+            <span>12</span>
+        </div>
+        <div class="timing">
+            <span>Seats</span>
+            <span>20 / 25</span>
+        </div>
+        <div id="crsProg">
+            <div id="progsbar"></div>
+        </div>
+        <p>5 seats left</p>
+        <button id="enroll">Enroll in this course</button>
+        <p>You can't enroll twice or when the course is full.</p>
+
+      </div>
+      </div>
+
+    
+    </main>
+  </body>
+</html>

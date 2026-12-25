@@ -1,0 +1,108 @@
+/* ----------------------- login ---------------------------------- */
+
+.login-page{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    min-height: 100vh;
+}
+
+/* ----------------------- intro panel ---------------------------------- */
+
+
+.login-intro{
+    background-color: var(--hunter-green);
+    color:var(--snow);
+    padding: 56px 64px;
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+}
+
+.brand{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-family: var(--font-display);
+    font-size: 22px;
+    font-weight: 700;
+}
+
+.brand img{
+    width: 44px;
+    height: 44px;
+}
+
+.intro-img{
+    display: flex;
+    justify-content: center;
+}
+
+.intro-img img {
+    box-sizing: border-box;
+    width: 420px;
+    max-width: 100%;
+    height: auto;
+    padding: 20px;
+    border-radius: 50%;
+    background-color: var(--green-hover);
+}
+.intro-content p{
+    color: var(--green-soft);
+    font-size: 16px;
+    line-height: 24px;
+    max-width: 520px;
+    margin: 12px 0 16px;
+}
+
+.role-badges{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.login-intro .badge{
+    background-color: var(--soft-beige);
+    color: var(--green-dark);
+    font-size: 12px;
+    font-weight: 600;
+}
+
+
+/* ----------------------- form panel ---------------------------------- */
+
+.login-panel{
+    background-color: var(--soft-beige);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 32px;
+}
+
+.login-card{
+    width: 460px;
+    max-width: 100%;
+    background-color: var(--snow);
+    border: 1px solid var(--beige-deep);
+    border-radius: 20px;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.login-card-header p{
+    color: var(--green-mute);
+    margin-top: 4px;
+}
+
+.login-fields{
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.login-fields .primary-btn{
+    width: 100%;
+    min-height: 44px;
+    font-weight: 700;
+}

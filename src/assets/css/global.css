@@ -1,5 +1,4 @@
-  @import url('https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap');
-
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap');
 
 :root {
   --hunter-green: #355e3b;
@@ -17,21 +16,16 @@
 
   --font-display: 'Outfit', sans-serif;
   --font-body: 'Plus Jakarta Sans', sans-serif;
-
-  /* Caption */
-  --text-caption-size: 12px;
-  --text-caption-lineheight: 16px;
-
 }
 *,
 *::before,
-*::after{
+*::after {
   box-sizing: border-box;
   margin: 0;
   padding: 0;
 }
 
-body{
+body {
   font-family: var(--font-body);
   font-size: 14px;
   line-height: 22px;
@@ -39,12 +33,11 @@ body{
   background-color: var(--soft-beige);
 }
 
-
-
 /* -----------------------------------Text----------------------------------- */
 
 .text-display {
   font-family: var(--font-display);
+  color: var(--green-dark);
   font-weight: 600;
   font-size: 44px;
   line-height: 50px;
@@ -131,7 +124,6 @@ button {
 .disabled-btn {
   background-color: var(--snow);
   color: var(--green-mute);
-  padding: 7px 15px;
   border: 1px solid var(--beige-deep);
 }
 
@@ -174,11 +166,10 @@ button {
   gap: 6px;
 }
 
-.field label{
+.field label {
   font-size: 13px;
   line-height: 18px;
   font-weight: 500;
-
 }
 
 .field input {
@@ -192,23 +183,65 @@ button {
   font: inherit;
 }
 
-.field input::placeholder{
+.field input::placeholder {
   color: var(--green-mute);
 }
 
-
-.field input:focus{
+.field input:focus {
   border-color: var(--hunter-green);
   outline: 2px solid var(--green-soft);
 }
 
-.field-error input{
-  border:1.5px solid var(--red);
+.field-error input {
+  border: 1.5px solid var(--red);
 }
 
-.error-text{
-  color:var(--red);
+.error-text {
+  color: var(--red);
   font-size: 12px;
   line-height: 16px;
   font-weight: 600;
+}
+
+/* -----------------Toggle switch------------------------ */
+.toggle-switch {
+  position: relative;
+  display: inline-block;
+  width: 50px;
+  height: 24px;
+}
+.toggle-switch input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.slider {
+  position: absolute;
+  cursor: pointer;
+  background-color: var(--soft-beige);
+  border-radius: 24px;
+  width: 100%;
+  height: 100%;
+  transition: background-color;
+}
+
+.slider::before {
+  content: '';
+  position: absolute;
+  height: 20px;
+  width: 20px;
+  left: 4px;
+  bottom: 2px;
+  background-color: var(--snow);
+  border-radius: 50%;
+  transition: transform 0.3s;
+}
+
+.toggle-switch input:checked + .slider {
+  background-color: var(--hunter-green);
+}
+
+.toggle-switch input:checked + .slider::before {
+  transform: translateX(26px);
 }

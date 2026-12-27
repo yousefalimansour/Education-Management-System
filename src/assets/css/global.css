@@ -1,5 +1,4 @@
-  @import url('https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap');
-
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap');
 
   :root {
     --hunter-green: #355e3b;
@@ -15,6 +14,7 @@
     --green-soft: #dce6da;
     --beige-deep: #e3d9c6;
 
+<<<<<<< HEAD
     --font-display: 'Outfit', sans-serif;
     --font-body: 'Plus Jakarta Sans', sans-serif;
 
@@ -50,6 +50,36 @@
     font-size: 44px;
     line-height: 50px;
   }
+=======
+  --font-display: 'Outfit', sans-serif;
+  --font-body: 'Plus Jakarta Sans', sans-serif;
+}
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-body);
+  font-size: 14px;
+  line-height: 22px;
+  color: var(--green-dark);
+  background-color: var(--soft-beige);
+}
+
+/* -----------------------------------Text----------------------------------- */
+
+.text-display {
+  font-family: var(--font-display);
+  color: var(--green-dark);
+  font-weight: 600;
+  font-size: 44px;
+  line-height: 50px;
+}
+>>>>>>> 0649f5c8cb9011fea4e5558cf663bf2d8d99e765
 
   /* Heading 1 */
   .text-h1 {
@@ -122,10 +152,18 @@
     color: var(--hunter-green);
   }
 
+<<<<<<< HEAD
   .danger-btn {
     background-color: var(--red-soft);
     color: var(--red);
   }
+=======
+.disabled-btn {
+  background-color: var(--snow);
+  color: var(--green-mute);
+  border: 1px solid var(--beige-deep);
+}
+>>>>>>> 0649f5c8cb9011fea4e5558cf663bf2d8d99e765
 
   .small-btn {
     border-radius: 8px;
@@ -169,6 +207,7 @@
     color: #8a5f00;
   }
 
+<<<<<<< HEAD
   .inactive-badge {
     background-color: var(--snow);
     color: var(--green-mute);
@@ -176,6 +215,13 @@
   }
 
   /* ----------------------- forms ---------------------------------- */
+=======
+.field label {
+  font-size: 13px;
+  line-height: 18px;
+  font-weight: 500;
+}
+>>>>>>> 0649f5c8cb9011fea4e5558cf663bf2d8d99e765
 
   .field {
     display: flex;
@@ -183,6 +229,7 @@
     gap: 10px;
   }
 
+<<<<<<< HEAD
   .field label {
     font-size: 13px;
     line-height: 18px;
@@ -378,3 +425,67 @@
     border-radius: 16px;
     padding: 24px;
   }
+=======
+.field input::placeholder {
+  color: var(--green-mute);
+}
+
+.field input:focus {
+  border-color: var(--hunter-green);
+  outline: 2px solid var(--green-soft);
+}
+
+.field-error input {
+  border: 1.5px solid var(--red);
+}
+
+.error-text {
+  color: var(--red);
+  font-size: 12px;
+  line-height: 16px;
+  font-weight: 600;
+}
+
+/* -----------------Toggle switch------------------------ */
+.toggle-switch {
+  position: relative;
+  display: inline-block;
+  width: 50px;
+  height: 24px;
+}
+.toggle-switch input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.slider {
+  position: absolute;
+  cursor: pointer;
+  background-color: var(--soft-beige);
+  border-radius: 24px;
+  width: 100%;
+  height: 100%;
+  transition: background-color;
+}
+
+.slider::before {
+  content: '';
+  position: absolute;
+  height: 20px;
+  width: 20px;
+  left: 4px;
+  bottom: 2px;
+  background-color: var(--snow);
+  border-radius: 50%;
+  transition: transform 0.3s;
+}
+
+.toggle-switch input:checked + .slider {
+  background-color: var(--hunter-green);
+}
+
+.toggle-switch input:checked + .slider::before {
+  transform: translateX(26px);
+}
+>>>>>>> 0649f5c8cb9011fea4e5558cf663bf2d8d99e765

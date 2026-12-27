@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="../assets/css/global.css" />
+    <link rel="stylesheet" href="../assets/css/admin.css" />
+  </head>
+  <body id="user-body">
+    <form>
+      <section id="form-header">
+        <section>
+          <img src="../assets/design-assets/icons/users.png" />
+          <section id="header-text">
+            <h1 class="text-h1">Add User</h1>
+            <p class="text-caption">
+              The user can sign in right after you save
+            </p>
+          </section>
+        </section>
+        <button class="ghost-btn text-body">close</button>
+      </section>
+      <section id="form-body">
+        <div class="field field-element">
+          <label for="full-name">Full name</label>
+          <input type="text" id="full-name" required />
+        </div>
+        <div class="field field-element">
+          <label for="femail">Email</label>
+          <input type="email" id="femail" required />
+        </div>
+        <div class="field field-element">
+          <label for="password">Password</label>
+          <input type="password" id="password" required />
+        </div>
+        <div class="field field-element">
+          <label for="phone">Phone</label>
+          <input type="tel" id="phone" required />
+        </div>
+        <div class="field field-element">
+          <label for="role">Role</label>
+          <select id="role" name="roles">
+            <option value="admin">Admin</option>
+            <option value="instructor">Instructor</option>
+            <option value="ta">TA</option>
+            <option value="student">Student</option>
+          </select>
+        </div>
+
+        <div class="field field-element">
+          <label for="role">Status</label>
+          <div class="toggle-status">
+            <label class="toggle-switch">
+              <input type="checkbox" id="status" />
+              <span class="slider"></span>
+            </label>
+
+            <span>Active</span>
+          </div>
+        </div>
+      </section>
+      <section id="form-footer" class="text-body-strong">
+        <button class="secondary-btn">Cancel</button>
+        <button class="primary-btn">Save User</button>
+      </section>
+    </form>
+  </body>
+</html>

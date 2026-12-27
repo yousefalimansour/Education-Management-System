@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile - EduManage</title>
+    <link rel="stylesheet" href="../assets/css/global.css">
+    <link rel="stylesheet" href="../assets/css/shared.css">
+</head>
+
+<body>
+    <div class="app">
+        <aside class="sidebar">
+            <div class="sidebar-logo">
+                <img src="../assets/design-assets/icons/cap.png" alt="">
+                <span>EduManage</span>
+            </div>
+            <p class="nav-label">Menu</p>
+
+            <nav>
+                <ul class="nav-list">
+                    <li>
+                        <a href="../student/dashboard.html" class="nav-link">
+                            <img src="../assets/design-assets/icons/dashboard.png" alt="">
+                            Dashboard</a>
+                    </li>
+                    <li>
+                        <a href="../student/course-catalog.html" class="nav-link">
+                            <img src="../assets/design-assets/icons/cap.png" alt="" />
+                            course catalog</a>
+                    </li>
+                    <li>
+                        <a href="../student/lesson.html" class="nav-link">
+                            <img src="../assets/design-assets/icons/book.png" alt="" />
+                            My courses</a>
+                    </li>
+                    <li>
+                        <a href="../student/assignments.html" class="nav-link">
+                            <img src="../assets/design-assets/icons/assignment.png" alt="" />
+                            Assignments</a>
+                    </li>
+                    <li>
+                        <a href="../student/exams.html" class="nav-link">
+                            <img src="../assets/design-assets/icons/exam.png" alt="" />
+                            Exams</a>
+                    </li>
+                    <li>
+                        <a href="../student/grades.html" class="nav-link">
+                            <img src="../assets/design-assets/icons/trophy.png" alt="" />
+                            Grades</a>
+                    </li>
+                    <li>
+                        <a href="../student/certificates.html" class="nav-link">
+                            <img src="../assets/design-assets/icons/certificate.png" alt="" />
+                            Certificates</a>
+                    </li>
+                    <li>
+                        <a href="../student/notifications.html" class="nav-link">
+                            <img src="../assets/design-assets/icons/bell.png" alt="">
+                            Notifications</a>
+                    </li>
+                    <li>
+                        <a href="../shared/profile.html" class="nav-link">
+                            <img src="../assets/design-assets/icons/profile.png" alt="">
+                            Profile</a>
+                    </li>
+                </ul>
+            </nav>
+
+
+            <button type="button" class="logout-btn" id="logout-btn">
+                <img src="../assets/design-assets/icons/shield.png" alt="">
+                                <span>Log out</span>
+
+            </button>
+        </aside>
+
+
+        <div class="main">
+            <header class="topbar">
+                <div class="topbar-title">
+                    <h1 class="text-h1">My profile</h1>
+                    <p class="text-caption">Update your personal information</p>
+                </div>
+
+                <div class="topbar-user">
+                    <a href="../student/notifications.html" class="topbar-bell" aria-label="Notifications">
+                        <img src="../assets/design-assets/icons/bell.png" alt="">
+                    </a>
+                    <span class="avatar">SA</span>
+                    <div>
+                        <p class="text-body-strong">Sara Ahmed</p>
+                        <p class="text-caption">Student</p>
+                    </div>
+                </div>
+
+            </header>
+            <main class="page-content profile-page">
+                <section class="profile-summary">
+                    <span class="profile-avatar">SA</span>
+                    <h2 class="text-h2">Sara Ahmed</h2>
+                    <p class="text-caption">sara.ahmed@edumanage.com</p>
+                    <span class="badge active-badge">Student</span>
+
+                    <div class="profile-facts">
+                        <div>
+                            <span>Status</span>
+                            <span class="bage active-badge">Active</span>
+                        </div>
+                        <div>
+                            <span>Member since</span>
+                            <span>Sep 2, 2026</span>
+                        </div>
+                    </div>
+                </section>
+
+        <section class="profile-info">
+            <h2 class="text-h2">Personal information</h2>
+            <form id="profile-form">
+                <div class="profile-fields">
+                    <div class="field">
+                        <label for="profile-name">Full name</label>
+                        <input type="text" id="profile-name" name="name" value="Sara Ahmed" autocomplete="name"
+                            required />
+                    </div>
+                    <div class="field">
+                        <label for="profile-phone">Phone</label>
+                        <input type="tel" id="profile-phone" name="phone" value="01098433918" autocomplete="tel" />
+                    </div>
+                    <div class="field">
+                        <label for="profile-contact-email">Contect email</label>
+                        <input type="email" id="profile-contact-email" name="contentEmail"
+                            value="sara.personal@gmail.com" />
+                    </div>
+                    <div class="field">
+                        <label for="profile-email">Email (login)</label>
+                        <input type="email" id="profile-email" name="email" value="sara.personal@gmail.com" readonly />
+                    </div>
+                </div>
+
+                <p class="text-caption profile-note">
+                    Email and role can be changed by the admin only.
+                </p>
+                <p id="profile-error" class="error-text" hidden>
+                    Please check the highlighted fields.
+                </p>
+
+                <div class="profile-actions">
+                    <button type="reset" class="secondary-btn">Cancel</button>
+                    <button type="submit" class="primary-btn">Save changes</button>
+                </div>
+            </form>
+        </section>
+
+        </main>
+    </div>
+    </div>
+
+</body>
+
+</html>

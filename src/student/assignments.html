@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="../assets/css/student.css" />
+  </head>
+  <body>
+    <aside>
+      <h2 class="text-h2">
+        <img src="../assets/design-assets/icons/cap.png" id="tIcon" /> EduManage
+      </h2>
+
+      <ul id="menu" class="text-body">
+        <li><span>menu</span></li>
+
+        <a href="http://127.0.0.1:5500/src/student/dashboard.html"><li>
+          <img
+            src="../assets/design-assets/icons/dashboard.png"
+            class="icons"
+          />Dashboard
+        </li></a>
+
+        <a href="http://127.0.0.1:5500/src/student/course-catalog.html"><li>
+          <img
+            src="../assets/design-assets/icons/cap.png"
+            class="icons"
+          />Course catalog
+        </li></a>
+
+       <a href="http://127.0.0.1:5500/src/student/lesson.html"><li>
+          <img src="../assets/design-assets/icons/book.png" class="icons" />My
+          courses
+        </li></a> 
+
+        <a href="http://127.0.0.1:5500/src/student/assignments.html"><li id="selected">
+          <img
+            src="../assets/design-assets/icons/assignment.png"
+            class="icons"
+          />Assignments
+        </li></a>
+
+        <a href="http://127.0.0.1:5500/src/student/exams.html"><li>
+          <img
+            src="../assets/design-assets/icons/exam.png"
+            class="icons"
+          />Exams
+        </li></a>
+
+        <a href="http://127.0.0.1:5500/src/student/grades.html"><li>
+          <img
+            src="../assets/design-assets/icons/trophy.png"
+            class="icons"
+          />Grades
+        </li></a>
+
+        <a href="http://127.0.0.1:5500/src/student/certificates.html"><li>
+          <img
+            src="../assets/design-assets/icons/certificate.png"
+            class="icons"
+          />Certificates
+        </li></a>
+        <a href="http://127.0.0.1:5500/src/student/notifications.html"><li>
+          <img
+            src="../assets/design-assets/icons/bell.png"
+            class="icons"
+          />Notifications
+        </li></a>
+        <a href=""><li>
+          <img
+            src="../assets/design-assets/icons/profile.png"
+            class="icons"
+          />Profile
+        </li></a>
+        <!-- logout btn -->
+        <li>
+          <button id="logout">
+            <img
+              src="../assets/design-assets/icons/shield.png"
+              class="icons"
+            />Log out
+          </button>
+        </li>
+      </ul>
+    </aside>
+
+    <main>
+      <ul id="mainheader">
+        <li>
+          <h1 class="text-h1 ">Assignments</h1>
+          <p class="text-caption">2 to do · 3 submitted · 4 graded</p>
+        </li>
+        <li>
+            <img src="../assets/design-assets/icons/bell.png" class="note" />
+        </li>
+        <li id="stdImg">
+          <img src="../assets/design-assets/icons/profile.png" class="icons" />
+        </li>
+        <li>
+          <h5>sara Ahmed</h5>
+          <p class="text-caption">student</p>
+        </li>
+      </ul>
+      </div>
+
+      <div id="crsbody">
+        <div id="cInfo">
+            <ul class="tabs">
+                <li class="text-body-strong selectedbtn">To do(2)</li>
+                <li class="text-body-strong">Submitted(3)</li>
+                <li class="text-body-strong">Graded(4)</li>
+            </ul>
+            <div class="imgback" style="text-align: start;">
+            <ul class="res">
+                <li><img src="../assets/design-assets/icons/assignment.png" class="icons"></li>
+                <li><p class="text-body-strong">Build a to-do app</p>
+                    <p class="text-caption">Introduction to JavaScript</p></li>
+                <li class="rejected-badge error-text">Tomorrow</li>
+            </ul>
+            </div>
+            
+            <ul class="res">
+                <li><img src="../assets/design-assets/icons/assignment.png" class="icons"></li>
+                <li><p class="text-body-strong">Wireframe a landing page</p>
+                    <p class="text-caption">UI Design Basics</p></li>
+                <li class="pending-badge bedge">In 3 days</li>
+            </ul>
+      </div>
+
+      <div id="vidbody">
+        <div class="resources">
+            <ul class="res">
+                <li><img src="../assets/design-assets/icons/assignment.png" id="tIcon"></li>
+                <li><p class="text-h2">Build a to-do app</p>
+                    <p class="text-caption" >Introduction to JavaScript · Max grade 100</p></li>
+                <li class="rejected-badge error-text">Due tomorrow · 23:59</li>
+            </ul>
+            <p class="mod">Build a to-do list with plain HTML, CSS and JavaScript. Save tasks in localStorage. Submit a short explanation and a link to your code.</p>
+            <p class="text-body-strong">Your answer</p>
+            <div class="field" >
+                <input type="text" id="ans"  placeholder="I built the app with plain HTML, CSS and JavaScript. Tasks are saved in localStorage…">
+            </div>
+            <p class="text-body-strong">Submission link</p>
+            <div class="field">
+                <input type="text" id="msg" placeholder="https://github.com/sara-ahmed/todo-app">
+            </div>
+            <div class="que">
+                <p class="text-caption" style="margin-top:15px;">Text answers and links only. After the deadline, submitting is closed.</p>
+            <button class="primary-btn enroll">Submit assignment</button> 
+            </div>
+            
+   
+        </div>
+        <div class="resources">
+            <ul class="res">
+               <li><img src="../assets/design-assets/icons/trophy.png" id="tIcon"></li> 
+                <li><p class="text-h2">Variables quiz · graded</p>
+                    <p class="text-caption">Evaluated Dec 12, 2026 by Mona Adel</p></li>
+                <li class="text-h2">9 / 10</li>
+            </ul>
+            <div class="imgback" style="text-align: start;">
+                <p class="text-body-strong">Your question</p>
+                <p class="text-body">Great job. Remember: typeof null returns "object".</p>
+            </div> 
+        </div>
+        
+    </div>
+      </div>
+    </main>
+  </body>
+</html>

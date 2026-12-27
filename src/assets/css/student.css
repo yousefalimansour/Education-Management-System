@@ -38,7 +38,7 @@ aside {
   flex-direction: column;
   flex: 1;
 }
-.selected{background-color: var(--green-soft);}
+#selected{background-color: var(--green-soft);}
 a{
   text-decoration: none;
   color: var(--green-dark);
@@ -191,7 +191,7 @@ h3{
 }
 #cInfo{
   flex: 1 1 300px;
-  max-width: 300px;
+  min-width: 300px;
   height: fit-content;
   background-color: var(--snow);
   border-radius: 5px;
@@ -257,6 +257,7 @@ h3{
   background-color: var(--green-soft);
   margin-bottom: 12px;
   text-align: center;
+  padding: 10px;
 }
 .mod{
   display: flex;
@@ -274,11 +275,10 @@ h3{
 .les{
   margin-left: auto;
 }
-.primary-btn{
-  margin: 10px 0px;
-  width: 100%;
+#enroll{
+width: 100%;
+margin: 5px 0;
 }
-
 /* lesson */
 .next{
   display: inline-block;
@@ -346,33 +346,50 @@ margin-top: 12px;
 .bedge{
   border: 1px solid transparent;
   border-radius: 10px;
-  padding: 10px;
+  padding: 5px;
   margin-right: 10px;
+  font-size: 12px;
+  line-height: 16px;
+  font-weight: 600;
+  width: fit-content;
+  height: fit-content;
 }
 .badges{
   margin: 20px 0px ;
+}
+.rejected-badge{
+  border: 1px solid transparent;
+  border-radius: 15px;
+  padding: 5px;
+  width: fit-content;
+  height: fit-content;
+  font-size: 12px;
 }
 .resources{
   background-color: var(--snow);
   padding: 18px;
   border-radius: 10px;
-  margin: 10px 0px;
+  margin:0 0 10px;
 }
 .res{
   display: flex;
   list-style-type: none;
   gap: 10px;
+  margin-bottom: 12px;
 
 }
 .res li:last-child{
   margin-left: auto;
 }
+
 #btns{
   display: flex;
 }
 .comp{
+  height: 40px;
+  margin: 5px 10px;
   width: fit-content;
-  margin: 0px 10px;
+  border: 1px solid var(--beige-deep);
 }
 #prev{
   margin-right: auto;
@@ -381,12 +398,28 @@ margin-top: 12px;
   display: flex;
   justify-content: space-between;
   width: 100%;
-  margin-top: 5px;
+  margin-top: 10px;
 }
 .field{
   width: 100%;
+  margin-bottom: 10px;
+  margin-top: 5px;
 }
-
+/* Assignment */
+#ans{
+height: 110px;
+}
+.tabs{
+  display: flex;
+  list-style-type: none;
+  justify-content: space-evenly;
+  border-bottom: 1px solid var(--beige-deep);
+  margin-bottom: 10px;
+}
+.selectedbtn{
+  border-bottom: 3px solid var(--hunter-green);
+  padding-bottom: 5px;
+}
 
 
 

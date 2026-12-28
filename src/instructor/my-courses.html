@@ -1,0 +1,221 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Courses</title>
+    <link rel="stylesheet" href="../assets/css/instructor.css">
+</head>
+
+<body class="courses-page">
+
+    <aside>
+
+        <h3>
+            <img src="../assets/design-assets/icons/cap.png" id="tIcon">
+            EduManage
+        </h3>
+
+        <ul id="menu">
+
+            <li><span>Menu</span></li>
+
+            <a href="">
+                <li>
+                    <img src="../assets/design-assets/icons/dashboard.png" class="icons">
+                    Dashboard
+                </li>
+            </a>
+
+            <a href="my-courses.html">
+                <li id="selected">
+                    <img src="../assets/design-assets/icons/book.png" class="icons">
+                    My courses
+                </li>
+            </a>
+
+            <a href="course-content.html">
+                <li>
+                    <img src="../assets/design-assets/icons/idea.png" class="icons">
+                    Content
+                </li>
+            </a>
+
+            <a href="assignments.html">
+                <li>
+                    <img src="../assets/design-assets/icons/assignment.png" class="icons">
+                    Assignments
+                </li>
+            </a>
+
+            <a href="">
+                <li>
+                    <img src="../assets/design-assets/icons/exam.png" class="icons">
+                    Exams
+                </li>
+            </a>
+
+            <a href="grades.html">
+                <li>
+                    <img src="../assets/design-assets/icons/trophy.png" class="icons">
+                    Grades
+                </li>
+            </a>
+
+            <a href="">
+                <li>
+                    <img src="../assets/design-assets/icons/progress.png" class="icons">
+                    Student progress
+                </li>
+            </a>
+
+            <a href="">
+                <li>
+                    <img src="../assets/design-assets/icons/chat.png" class="icons">
+                    Questions
+                </li>
+            </a>
+
+            <a href="">
+                <li>
+                    <img src="../assets/design-assets/icons/megaphone.png" class="icons">
+                    Announcements
+                </li>
+            </a>
+
+            <a href="">
+                <li>
+                    <img src="../assets/design-assets/icons/profile.png" class="icons">
+                    Profile
+                </li>
+            </a>
+
+            <li>
+                <button id="logout">
+                    <img src="../assets/design-assets/icons/shield.png" class="icons">
+                    Log out
+                </button>
+            </li>
+
+        </ul>
+
+    </aside>
+
+    <main>
+
+        <ul id="mainheader">
+
+            <li>
+                <h3>My courses</h3>
+                <p>Courses you teach · new courses need admin approval</p>
+            </li>
+
+            <li>
+                <img src="../assets/design-assets/icons/bell.png" class="note">
+            </li>
+
+            <li id="stdImg">
+                <img src="../assets/design-assets/icons/profile.png" class="icons">
+            </li>
+
+            <li>
+                <h5>Mona Adel</h5>
+                <p>Instructor</p>
+            </li>
+
+        </ul>
+
+        <div class="courses-toolbar">
+
+            <ul class="course-tabs">
+                <li class="active-tab">All (4)</li>
+                <li>Published (2)</li>
+                <li>Pending (1)</li>
+                <li>Rejected (1)</li>
+            </ul>
+
+            <button class="request-course">
+                + Request new course
+            </button>
+
+        </div>
+
+        <div class="courses-grid">
+
+            <div class="course-card">
+
+                <div class="course-image">
+                    <span><img src="../assets/design-assets/icons/book.png" width="60px"></span>
+                </div>
+
+                <span class="course-status approved">Approved</span>
+
+                <h3>Introduction to JavaScript</h3>
+
+                <p>Published · 18 students</p>
+
+                <button>Open course</button>
+
+            </div>
+
+            <div class="course-card">
+
+                <div class="course-image">
+                    <span><img src="../assets/design-assets/icons/backup.png " width="60px"></span>
+                </div>
+
+                <span class="course-status approved">Approved</span>
+
+                <h3>Intro to Databases</h3>
+
+                <p>Published · 30 students</p>
+
+                <button>Open course</button>
+
+            </div>
+
+            <div class="course-card">
+
+                <div class="course-image">
+                    <span><img src="../assets/design-assets/icons/video.png " width="60px"></span>
+                </div>
+
+                <span class="course-status pending-course">Pending approval</span>
+
+                <h3>Web Accessibility</h3>
+
+                <p>Sent Dec 20 · waiting for admin</p>
+
+                <button>Open course</button>
+
+            </div>
+
+            <div class="course-card">
+
+                <div class="course-image">
+                    <span><img src="../assets/design-assets/icons/shield.png" width="60px"></span>
+                </div>
+
+                <span class="course-status rejected-course">Rejected</span>
+
+                <h3>Mobile Layouts</h3>
+
+                <p>Rejected Dec 12</p>
+
+                <div class="rejection-reason">
+                    Reason: add a course outline and capacity.
+                </div>
+
+                <button>Edit &amp; resend</button>
+
+            </div>
+
+        </div>
+
+    </main>
+
+</body>
+
+</html>

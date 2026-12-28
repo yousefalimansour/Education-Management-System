@@ -191,15 +191,11 @@ main {
   background-color: var(--green-soft);
   border-radius: 8px;
 }
-h4{
-  display: inline;
-}
+
 h2,h1{
   margin: 10px 0px;
 }
-h3{
-  margin: 0px 5px;
-}
+
 /* crs details */
 #crsbody{
   display: flex;

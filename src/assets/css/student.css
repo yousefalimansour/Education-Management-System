@@ -1,4 +1,5 @@
 @import "global.css";
+
 body {
   display: flex;
 }
@@ -28,6 +29,10 @@ body {
 .icons40 {
   width: 40px;
   height: 40px;
+}
+.icons36 {
+  width: 36px;
+  height: 36px;
 }
 .icons52{
   width: 52px;
@@ -105,7 +110,7 @@ main {
   background: var(--green-soft);
   border-radius: 5px; 
 }
-#stdImg {
+.stdImg {
   width: 40px;
   height: 40px;
   border-radius: 50%;
@@ -262,6 +267,7 @@ h3{
   border-radius: 5px;
   padding: 15px;
   border: 1px solid var(--beige-deep);
+  overflow-x: scroll;
 }
 #crsImg{
   width: 150px;
@@ -519,6 +525,10 @@ display: flex;
   margin-bottom: 10px;
   padding: 5px;
 }
+.deadlines .res .secondary-btn{
+  width: fit-content;
+  height: fit-content;
+}
 .dashfooter{
   margin-top: 20px;
   border-radius: 14px;
@@ -545,21 +555,59 @@ display: flex;
 }
 
 /* student progress */
-.stdprog td{
-
+table {
+  border-collapse: collapse;
   width: 100%;
-  border-collapse: separate;
-  padding: 12px 14px;
-  white-space: nowrap;
-  border-spacing: 10px; 
-  border-bottom: 1px solid var(--beige-deep); 
- 
-}
-.stdprog td:nth-child(2){
-  width: 180px;
 }
 
+table thead {
+  text-align: left;
+  background-color: var(--soft-beige);
+}
+table th,
+table td {
+  padding: 10px;
+  overflow: hidden;
+}
 
+table thead :first-child {
+  border-top-left-radius: 8px;
+  border-bottom-left-radius: 8px;
+}
 
+table thead :last-child {
+  border-top-right-radius: 8px;
+  border-bottom-right-radius: 8px;
+}
 
-
+table tr {
+  border-bottom: 1px solid var(--beige-deep);
+}
+table thead tr{
+  border-bottom: none;
+}
+table .secondary-btn,
+table .active-badge{
+  border-radius: 15px;
+  padding:5px  10px;
+  text-align: center;
+  
+}
+table button.secondary-btn {
+  border-radius: 10px;
+  padding: 12px 6px;
+  
+}
+.field select{
+  width: 100%;
+  min-height: 44px;
+  padding: 11px 14px;
+  border: 1px solid var(--beige-deep);
+  border-radius: 8px;
+  background-color: var(--snow);
+  color: var(--green-dark);
+  font: inherit;
+}
+#deta{
+  height: 110px;
+}

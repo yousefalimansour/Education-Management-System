@@ -1,15 +1,15 @@
-@import "global.css";
+@import 'global.css';
 body {
   display: flex;
 }
-.text-caption{
+.text-caption {
   color: var(--green-mute);
   margin-top: 3px;
 }
-.text-body-strong{
+.text-body-strong {
   color: var(--green-dark);
 }
-.secondary-btn{
+.secondary-btn {
   border-radius: 15px;
   padding: 5px;
   margin-right: 3px;
@@ -38,8 +38,10 @@ aside {
   flex-direction: column;
   flex: 1;
 }
-#selected{background-color: var(--green-soft);}
-a{
+#selected {
+  background-color: var(--green-soft);
+}
+a {
   text-decoration: none;
   color: var(--green-dark);
 }
@@ -79,7 +81,6 @@ main {
   align-items: center;
   list-style-type: none;
   gap: 12px;
-
 }
 #mainheader li:first-child {
   margin-right: auto;
@@ -89,7 +90,7 @@ main {
   height: 40px;
   border: 1px solid var(--beige-deep);
   background: var(--green-soft);
-  border-radius: 5px; 
+  border-radius: 5px;
 }
 #stdImg {
   width: 40px;
@@ -123,9 +124,8 @@ main {
   margin-left: auto;
   border-radius: 10px;
   padding: 0px;
-
 }
-#selec #all{
+#selec #all {
   background: var(--hunter-green);
   color: var(--snow);
 }
@@ -138,7 +138,7 @@ main {
 /* design of courses */
 #courses {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%,240px), 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr));
   gap: 12px;
 }
 .cItem {
@@ -151,8 +151,7 @@ main {
   align-items: center;
   list-style-type: none;
   gap: 12px;
-   color: var(--hunter-green);
-  
+  color: var(--hunter-green);
 }
 #crsInfo li:first-child {
   margin-right: auto;
@@ -172,24 +171,25 @@ main {
   background-color: var(--green-soft);
   border-radius: 8px;
 }
-h4{
+h4 {
   display: inline;
 }
-h2,h1{
+h2,
+h1 {
   margin: 10px 0px;
 }
-h3{
+h3 {
   margin: 0px 5px;
 }
 /* crs details */
-#crsbody{
+#crsbody {
   display: flex;
   flex-wrap: wrap;
   gap: 20px;
   justify-content: space-between;
   margin-top: 20px;
 }
-#cInfo{
+#cInfo {
   flex: 1 1 300px;
   min-width: 300px;
   height: fit-content;
@@ -197,46 +197,46 @@ h3{
   border-radius: 5px;
   padding: 15px;
 }
-#crsProg{
+#crsProg {
   width: 100%;
   height: 8px;
   background-color: var(--soft-beige);
   border-radius: 5px;
   margin: 10px 0px;
 }
-#progsbar{
+#progsbar {
   width: 80%;
   height: 8px;
   background-color: var(--hunter-green);
   border-radius: 5px;
 }
-#prog{
-   display: flex;
-   gap: 15px;
+#prog {
+  display: flex;
+  gap: 15px;
 }
-#lessProg{
-  width:100%;
+#lessProg {
+  width: 100%;
   height: 8px;
   background-color: var(--soft-beige);
   border-radius: 5px;
   margin: 10px 0px;
 }
-#less{
+#less {
   width: 42%;
   height: 8px;
   background-color: var(--hunter-green);
   border-radius: 5px;
 }
-.timing{
+.timing {
   display: flex;
   justify-content: space-between;
   margin: 10px 0px;
 }
-#insInfo{
+#insInfo {
   display: flex;
   gap: 10px;
 }
-#details{
+#details {
   flex: 2 1 400px;
   width: 100%;
   max-width: 744px;
@@ -245,42 +245,41 @@ h3{
   border-radius: 5px;
   padding: 15px;
 }
-#crsImg{
+#crsImg {
   width: 150px;
   height: 150px;
   background-color: var(--green-soft);
   border-radius: 5px;
-  
 }
-.imgback{
+.imgback {
   border-radius: 5px;
   background-color: var(--green-soft);
   margin-bottom: 12px;
   text-align: center;
   padding: 10px;
 }
-.mod{
+.mod {
   display: flex;
   background-color: var(--soft-beige);
   margin: 12px 0px;
-  padding:10px 12px ;
+  padding: 10px 12px;
   border-radius: 5px;
   color: var(--green-dark);
 }
-.tags{
+.tags {
   border: 1px solid var(--green-soft);
   border-radius: 15px;
   padding: 2px 5px;
 }
-.les{
+.les {
   margin-left: auto;
 }
-#enroll{
-width: 100%;
-margin: 5px 0;
+#enroll {
+  width: 100%;
+  margin: 5px 0;
 }
 /* lesson */
-.next{
+.next {
   display: inline-block;
   width: 20px;
   height: 20px;
@@ -290,16 +289,15 @@ margin: 5px 0;
   align-content: center;
   margin-right: 5px;
 }
-.innext{
+.innext {
   width: 10px;
   height: 10px;
   background-color: var(--snow);
   border: 1px solid var(--snow);
   border-radius: 50%;
-  margin:0px 4.5px;
-
+  margin: 0px 4.5px;
 }
-.notnext{
+.notnext {
   display: inline-block;
   width: 20px;
   height: 20px;
@@ -309,7 +307,7 @@ margin: 5px 0;
   border: 2px solid var(--beige-deep);
   margin-left: 10px;
 }
-.check{
+.check {
   display: inline-block;
   width: 22px;
   height: 22px;
@@ -317,33 +315,33 @@ margin: 5px 0;
   margin-left: 5px;
   margin-top: 12px;
 }
-.colored{
-background-color: var(--green-soft);
-padding: 8px 10px;
-border-radius: 5px;
-margin-top: 12px;
+.colored {
+  background-color: var(--green-soft);
+  padding: 8px 10px;
+  border-radius: 5px;
+  margin-top: 12px;
 }
-#vidbody{
+#vidbody {
   flex: 2 1 400px;
   max-width: 744px;
   height: fit-content;
   border-radius: 5px;
   padding: 0px;
 }
-#vidback{
+#vidback {
   width: 100%;
   height: 380px;
   background: var(--hunter-green);
-  padding:100px;
+  padding: 100px;
   text-align: center;
   color: var(--snow);
   border-radius: 18px;
 }
-#vidimg{
+#vidimg {
   width: 110px;
   height: 110px;
 }
-.bedge{
+.bedge {
   border: 1px solid transparent;
   border-radius: 10px;
   padding: 5px;
@@ -354,10 +352,10 @@ margin-top: 12px;
   width: fit-content;
   height: fit-content;
 }
-.badges{
-  margin: 20px 0px ;
+.badges {
+  margin: 20px 0px;
 }
-.rejected-badge{
+.rejected-badge {
   border: 1px solid transparent;
   border-radius: 15px;
   padding: 5px;
@@ -365,61 +363,57 @@ margin-top: 12px;
   height: fit-content;
   font-size: 12px;
 }
-.resources{
+.resources {
   background-color: var(--snow);
   padding: 18px;
   border-radius: 10px;
-  margin:0 0 10px;
+  margin: 0 0 10px;
 }
-.res{
+.res {
   display: flex;
   list-style-type: none;
   gap: 10px;
   margin-bottom: 12px;
-
 }
-.res li:last-child{
+.res li:last-child {
   margin-left: auto;
 }
 
-#btns{
+#btns {
   display: flex;
 }
-.comp{
+.comp {
   height: 40px;
   margin: 5px 10px;
   width: fit-content;
   border: 1px solid var(--beige-deep);
 }
-#prev{
+#prev {
   margin-right: auto;
 }
-.que{
+.que {
   display: flex;
   justify-content: space-between;
   width: 100%;
   margin-top: 10px;
 }
-.field{
+.field {
   width: 100%;
   margin-bottom: 10px;
   margin-top: 5px;
 }
 /* Assignment */
-#ans{
-height: 110px;
+#ans {
+  height: 110px;
 }
-.tabs{
+.tabs {
   display: flex;
   list-style-type: none;
   justify-content: space-evenly;
   border-bottom: 1px solid var(--beige-deep);
   margin-bottom: 10px;
 }
-.selectedbtn{
+.selectedbtn {
   border-bottom: 3px solid var(--hunter-green);
   padding-bottom: 5px;
 }
-
-
-

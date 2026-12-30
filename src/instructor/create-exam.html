@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Create Exam </title>
+    <script src="../js/create-exam.js" defer></script>
+    <link rel="stylesheet" href="../assets/css/instructor.css" />
+</head>
+<body>
+       <aside>
+      <h3>
+        <img src="../assets/design-assets/icons/cap.png" id="tIcon" /> EduManage
+      </h3>
+
+      <ul id="menu">
+        <li><span>menu</span></li>
+
+        <a href="http://127.0.0.1:5500/src/student/dashboard.html"><li>
+          <img
+            src="../assets/design-assets/icons/dashboard.png"
+            class="icons"
+          />Dashboard
+        </li></a>
+
+        <a href="http://127.0.0.1:5500/src/student/course-catalog.html"><li id="selected">
+          <img
+            src="../assets/design-assets/icons/cap.png"
+            class="icons"
+          />Course catalog
+        </li></a>
+
+       <a href=""><li>
+          <img src="../assets/design-assets/icons/book.png" class="icons" />My
+          courses
+        </li></a> 
+
+        <a href="http://127.0.0.1:5500/src/student/assignments.html"><li>
+          <img
+            src="../assets/design-assets/icons/assignment.png"
+            class="icons"
+          />Assignments
+        </li></a>
+
+        <a href="http://127.0.0.1:5500/src/student/exams.html"><li>
+          <img
+            src="../assets/design-assets/icons/exam.png"
+            class="icons"
+          />Exams
+        </li></a>
+
+        <a href="http://127.0.0.1:5500/src/student/grades.html"><li>
+          <img
+            src="../assets/design-assets/icons/trophy.png"
+            class="icons"
+          />Grades
+        </li></a>
+
+        <a href="http://127.0.0.1:5500/src/student/certificates.html"><li>
+          <img
+            src="../assets/design-assets/icons/certificate.png"
+            class="icons"
+          />Certificates
+        </li></a>
+        <a href="http://127.0.0.1:5500/src/student/notifications.html"><li>
+          <img
+            src="../assets/design-assets/icons/bell.png"
+            class="icons"
+          />Notifications
+        </li></a>
+        <a href=""><li>
+          <img
+            src="../assets/design-assets/icons/profile.png"
+            class="icons"
+          />Profile
+        </li></a>
+        <!-- logout btn -->
+        <li>
+          <button id="logout">
+            <img
+              src="../assets/design-assets/icons/shield.png"
+              class="icons"
+            />Log out
+          </button>
+        </li>
+      </ul>
+    </aside>
+
+<main>   
+<header id="ins_mainheader">
+  <div>
+    <h1>Create Exam</h1>
+    <!-- <p>intro to js</p> -->
+  </div>
+   <div  class="instructor-info">
+      <div>
+         <img src="../assets/design-assets/icons/bell.png" class="note" />
+         </div>
+       <div id="stdImg">
+         <img src="../assets/design-assets/icons/profile.png" class="icons" />
+         </div>
+      <div>
+         <h5>Mariam ElAmrity</h5>
+          <p>Instructor</p>
+         </div>
+
+    </div>
+
+
+</header>
+<div class="all-details">
+  <div class="main-body">
+  <div class="exam-details">
+
+    <header class="details-header">
+        <img src="../assets/design-assets/icons/exam.png" class="note">
+        <h2 class="text-h2">Exam Details</h2>
+    </header>
+
+    <div class="form-row">
+
+        <div class="field exam-title">
+            <label>Exam Title</label>
+            <input type="text" placeholder="Enter Exam Title">
+        </div>
+
+        <div class="field duration">
+            <label>Duration (minutes)</label>
+            <input type="number" placeholder="Enter Exam Duration">
+        </div>
+
+    </div>
+
+    <div class="form-row">
+
+        <div class="field open" >
+            <label>Opens</label>
+            <input type="datetime-local">
+        </div>
+
+        <div class="field close">
+            <label>Closes</label>
+            <input type="datetime-local">
+        </div>
+
+    </div>
+
+    <div class="visibility">
+        <input type="checkbox" checked>
+        <label>Visible to enrolled students</label>
+    </div>
+
+   </div>
+   
+    
+<div class="questions-section">
+
+    <div id="questions-container"></div>
+
+    <!-- Multiple Choice -->
+    <template id="mcq-template">
+        <div class="field">
+            <label>Answer Options</label>
+
+            <div class="option-row">
+                <input type="radio" name="correct-answer">
+                <input type="text" placeholder="Option A">
+            </div>
+
+            <div class="option-row">
+                <input type="radio" name="correct-answer">
+                <input type="text" placeholder="Option B">
+            </div>
+
+            <div class="option-row">
+                <input type="radio" name="correct-answer">
+                <input type="text" placeholder="Option C">
+            </div>
+
+            <div class="option-row">
+                <input type="radio" name="correct-answer">
+                <input type="text" placeholder="Option D">
+            </div>
+        </div>
+    </template>
+
+    <!-- True / False -->
+    <template id="true-false-template">
+        <div class="field">
+            <label>Correct Answer</label>
+
+            <div class="option-row">
+                <input type="radio" name="correct-answer" value="true">
+                <label>True</label>
+            </div>
+
+            <div class="option-row">
+                <input type="radio" name="correct-answer" value="false">
+                <label>False</label>
+            </div>
+        </div>
+    </template>
+
+    <!-- Essay -->
+    <template id="essay-template">
+        <div class="field">
+            <label>Model Answer (Optional)</label>
+            <textarea placeholder="Enter the expected answer"></textarea>
+        </div>
+    </template>
+
+        <button class="primary-btn add-question" id="add-question">
+           + Add Question
+         </button>
+
+    </div>
+
+   </div>
+  <div>
+   <div class="exam-summary">
+    <header class="summary-header">
+       <img src="../assets/design-assets/icons/timer.png" class="note">
+        <h2 class="text-h2">Exam Summary</h2>
+    </header>
+    <label class="summary-label">Questions</label>
+    <label class="summary-label">Total Marks</label>
+    <label class="summary-label">Duration</label>
+    <label class="summary-label">Window</label>
+    <label class="summary-label">Attempts</label>
+    <button class="primary-btn save">Save Exam</button>
+    <button class="secondary-btn show">Show as student</button>
+    </div>
+
+   <div class="exam-notice">
+
+    <img src="../assets/design-assets/icons/idea.png" class="note">
+
+    <p class="text-caption">
+        The exam auto-submits when the timer ends.
+        <br>
+        Results stay hidden until you publish them.
+    </p>
+
+    </div>
+   </div>
+</div>
+</main> 
+</body>
+</html>

@@ -584,3 +584,73 @@ table tfoot tr:last-child {
   justify-content: space-between;
   margin: 10px 0px;
 }
+
+/* --------------------- amanage courses ---------------------------------- */
+#create-course {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  align-items: start;
+  margin: 30px 0px;
+}
+
+#course-form {
+  width: 70%;
+  background-color: var(--snow);
+  border-radius: 15px;
+  padding: 20px;
+}
+
+#course-form #form-header {
+  display: flex;
+  justify-content: left;
+  align-items: center;
+  gap: 10px;
+}
+
+#course-form #form-header img {
+  width: 50px;
+  margin-bottom: 10px;
+}
+
+#course-form #form-body {
+  display: grid;
+  grid-template-columns: auto auto;
+  gap: 20px;
+}
+
+#course-form #desc {
+  grid-column: span 2;
+}
+
+#course-form #description {
+  height: 100px;
+}
+
+#ta-toggle {
+  display: flex;
+  justify-content: left;
+}
+
+#publish-toggle {
+  display: flex;
+  justify-content: right;
+}
+
+#course-form #form-footer {
+  display: flex;
+  justify-content: right;
+  margin-top: 20px;
+}
+
+#create-course .course-card {
+  width: calc(30% - 20px);
+}
+
+#create-course .course-card button {
+  width: 100%;
+}
+
+#create-course .course-card .crs-img {
+  margin-top: 10px;
+}

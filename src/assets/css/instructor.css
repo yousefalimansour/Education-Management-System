@@ -1,0 +1,277 @@
+@import "student.css";
+#ins_mainheader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  list-style-type: none;
+  gap: 10px;
+  height: 50px;
+  margin-bottom: 10px;
+
+}
+.instructor-info {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.exam-details {
+    background-color: var(--snow);
+    padding: 20px;
+    border-radius: 12px;
+    
+}
+
+.details-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.note {
+    width: 24px;
+    height: 24px;
+    object-fit: contain;
+}
+
+.form-row {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 15px;
+}
+
+.open{
+    flex: 1;
+   
+}
+
+.close {
+    flex: 1;
+}
+
+.exam-title {
+    flex: 3;
+}
+
+.duration {
+    flex: 1;
+}
+
+.visibility {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 5px;
+}
+
+.visibility input {
+    accent-color: var(--hunter-green);
+    cursor: pointer;
+}
+
+.exam-summary {
+    background-color: var(--snow);
+    padding: 20px;
+    border-radius: 12px;
+    
+}
+.all-details {
+    display: flex;
+    gap: 20px;
+    width: 100%;
+}
+
+.main-body{
+    flex: 2;
+   
+}
+
+.exam-summary {
+    flex: 1;
+}
+.summary-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+.summary-label {
+    font-size: var(--text-caption-size);
+    line-height: var(--text-caption-lineheight);
+    color: var(--green-mute);
+    font-weight: 500;
+    margin: 15px;
+     display: block;
+}
+.save,
+.show {
+    display: block;
+    width: 80%;
+    margin: 10px auto;
+}
+
+.exam-notice {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    background-color: var(--blue);
+    padding: 12px;
+    border-radius: 8px;
+    margin-top: 15px;
+}
+
+.exam-notice .note {
+    width: 20px;
+    height: 20px;
+    object-fit: contain;
+}
+
+.exam-notice p {
+    color: var(--green-dark);
+}
+.add-question {
+    width: 100%;
+    margin-top: 15px;
+     font-weight: bolder;
+}
+
+
+/* Questions Section */
+
+.questions-section {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.question-card {
+    background-color: var(--snow);
+    border: 1px solid var(--beige-deep);
+    border-radius: 12px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* Question Header */
+
+.question-header {
+    display: flex;
+    align-items: end;
+    justify-content: space-between;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.question-header h3 {
+    color: var(--green-dark);
+    margin: 0;
+    align-self: center;
+}
+
+.question-header .field {
+    flex: 1;
+    min-width: 120px;
+}
+
+/* Question Fields */
+
+.question-card .field {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.question-card label {
+    color: var(--green-dark);
+    font-weight: 600;
+}
+
+.question-card input:not([type="radio"]),
+.question-card select,
+.question-card textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid var(--beige-deep);
+    border-radius: 8px;
+    background-color: white;
+    font-family: var(--font-body);
+    font-size: 14px;
+    outline: none;
+}
+
+.question-card input:focus,
+.question-card select:focus,
+.question-card textarea:focus {
+    border-color: var(--hunter-green);
+}
+
+.question-card textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+/* Answer Options */
+
+.option-row {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 12px;
+}
+
+.option-row input[type="radio"] {
+    width: 18px;
+    height: 18px;
+    accent-color: var(--hunter-green);
+    cursor: pointer;
+    flex-shrink: 0;
+}
+
+.option-row input[type="text"] {
+    flex: 1;
+}
+
+/* Delete Button */
+
+.delete-question {
+    padding: 10px 16px;
+    border: none;
+    border-radius: 8px;
+    background-color: #f8e3e1;
+    color: var(--red);
+    font-family: var(--font-body);
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.delete-question:hover {
+    background-color: var(--red);
+    color: white;
+}
+
+/* Add Question Button */
+
+.add-question {
+    align-self: flex-start;
+    margin-top: 5px;
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+    .question-header {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .question-header .field {
+        width: 100%;
+    }
+
+    .delete-question {
+        align-self: flex-start;
+    }
+}

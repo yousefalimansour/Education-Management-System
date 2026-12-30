@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="../assets/css/global.css" />
+    <link rel="stylesheet" href="../assets/css/admin.css" />
+  </head>
+  <body>
+    <aside>
+      <h2 class="text-h2">
+        <img src="../assets/design-assets/icons/cap.png" id="tIcon" /> EduManage
+      </h2>
+
+      <ul id="menu" class="text-body">
+        <li><span>menu</span></li>
+
+        <section class="hover-items">
+          <a href="http://127.0.0.1:5500/src/admin/dashboard.html"
+            ><li>
+              <img
+                src="../assets/design-assets/icons/dashboard.png"
+                class="icons"
+              />Dashboard
+            </li></a
+          >
+
+          <a href="http://127.0.0.1:5500/src/admin/users.html"
+            ><li id="selected">
+              <img
+                src="../assets/design-assets/icons/users.png"
+                class="icons"
+              />Users
+            </li></a
+          >
+
+          <a href="http://127.0.0.1:5500/src/admin/categories.html"
+            ><li>
+              <img
+                src="../assets/design-assets/icons/folder.png"
+                class="icons"
+              />My Categories
+            </li></a
+          >
+
+          <a href="http://127.0.0.1:5500/src/admin/courses.html"
+            ><li>
+              <img
+                src="../assets/design-assets/icons/book.png"
+                class="icons"
+              />Courses
+            </li></a
+          >
+
+          <a href="http://127.0.0.1:5500/src/admin/enrollments"
+            ><li>
+              <img
+                src="../assets/design-assets/icons/clipboard.png"
+                class="icons"
+              />Enrollments
+            </li></a
+          >
+
+          <a href="http://127.0.0.1:5500/src/shared/announcements.html"
+            ><li>
+              <img
+                src="../assets/design-assets/icons/megaphone.png"
+                class="icons"
+              />Announcement
+            </li></a
+          >
+
+          <a href="http://127.0.0.1:5500/src/admin/backup.html"
+            ><li>
+              <img
+                src="../assets/design-assets/icons/backup.png"
+                class="icons"
+              />Backup
+            </li></a
+          >
+
+          <a href="http://127.0.0.1:5500/src/admin/profile.html"
+            ><li>
+              <img
+                src="../assets/design-assets/icons/profile.png"
+                class="icons"
+              />Profile
+            </li></a
+          >
+        </section>
+
+        <!-- logout btn -->
+        <li>
+          <button id="logout">
+            <img
+              src="../assets/design-assets/icons/shield.png"
+              class="icons"
+            />Log out
+          </button>
+        </li>
+      </ul>
+    </aside>
+
+    <main>
+      <ul id="mainheader">
+        <li>
+          <h1 class="text-h1">Create course</h1>
+          <p class="text-caption">
+            instructor use the same form to request a course(status: pending)
+          </p>
+        </li>
+        <li>
+          <img src="../assets/design-assets/icons/bell.png" class="note" />
+        </li>
+        <li id="stdImg">
+          <img src="../assets/design-assets/icons/profile.png" class="icons" />
+        </li>
+        <li>
+          <h5>sara Ahmed</h5>
+          <p class="text-caption">student</p>
+        </li>
+      </ul>
+      <!-- main page  -->
+      <section id="create-course">
+        <form id="course-form">
+          <section id="form-header">
+            <img src="../assets/design-assets/icons/book.png" />
+            <span class="text-h2 text-dark">Course details</span>
+          </section>
+          <section id="form-body">
+            <div class="field field-element">
+              <label for="title">Title</label>
+              <input type="text" id="title" required />
+            </div>
+
+            <div class="field field-element">
+              <label for="category">Category</label>
+              <select id="category" name="category">
+                <option value="admin">Programming</option>
+                <option value="instructor">Instructor</option>
+                <option value="ta">TA</option>
+                <option value="student">Student</option>
+              </select>
+            </div>
+
+            <div class="field field-element" id="desc">
+              <label for="description">Description</label>
+              <input type="text" id="description" required />
+            </div>
+
+            <div class="field field-element">
+              <label for="instructor">Instructor</label>
+              <select id="instructor" name="instructor">
+                <option value="admin">Programming</option>
+                <option value="instructor">Instructor</option>
+                <option value="ta">TA</option>
+                <option value="student">Student</option>
+              </select>
+            </div>
+
+            <div class="field field-element">
+              <label for="ta">Teaching assistant</label>
+              <select id="ta" multiple size="1">
+                <option value="admin" selected>Programming</option>
+                <option value="instructor">Instructor</option>
+                <option value="ta">TA</option>
+                <option value="student">Student</option>
+              </select>
+            </div>
+
+            <div class="field field-element">
+              <label for="capacity">Capacity</label>
+              <input type="number" id="capacity" min="0" required />
+            </div>
+
+            <div class="field field-element">
+              <label for="img-url">Course image URL</label>
+              <input type="url" id="img-url" required />
+            </div>
+
+            <div class="field field-element">
+              <label for="start-date">Start date</label>
+              <input type="date" id="start-date" required />
+            </div>
+
+            <div class="field field-element">
+              <label for="end-date">end date</label>
+              <input type="date" id="end-date" required />
+            </div>
+
+            <div class="field-element" id="ta-toggle">
+              <div class="toggle-status">
+                <label class="toggle-switch">
+                  <input type="checkbox" id="status" />
+                  <span class="slider"></span>
+                </label>
+
+                <span>TAs can propose grades</span>
+              </div>
+            </div>
+
+            <div class="field-element" id="publish-toggle">
+              <div class="toggle-status">
+                <label class="toggle-switch">
+                  <input type="checkbox" id="status" />
+                  <span class="slider"></span>
+                </label>
+
+                <span>Published</span>
+              </div>
+            </div>
+          </section>
+          <section id="form-footer">
+            <button class="secondary-btn text-body-strong">Cancel</button>
+            <button class="primary-btn text-body-strong">Save course</button>
+          </section>
+        </form>
+
+        <!-- preview -->
+
+        <div class="course-card text-caption">
+          <p>Catalog preview</p>
+          <div class="crs-img">
+            <img src="../assets/design-assets/icons/book.png" />
+          </div>
+          <div class="crs-badges">
+            <span class="badge inactive-badge">Programming</span>
+          </div>
+          <h2 class="text-h2 text-dark">Introduction to JavaScript</h2>
+          <div class="crs-details">
+            <span
+              ><span class="name-logo">MA</span
+              ><span class="text-dark">Mona Adel</span>
+            </span>
+            <span>18 /30 seats</span>
+          </div>
+
+          <div class="crs-actions">
+            <button class="text-body-strong primary-btn">Enroll</button>
+          </div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

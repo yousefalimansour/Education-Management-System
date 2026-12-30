@@ -1,22 +1,46 @@
-@import 'global.css';
+@import "global.css";
+
 body {
   display: flex;
 }
-.text-caption {
+.text-caption{
   color: var(--green-mute);
   margin-top: 3px;
 }
-.text-body-strong {
+.text-body-strong{
   color: var(--green-dark);
 }
-.secondary-btn {
+.text-h2{
+  color: var(--hunter-green);
+}
+.secondary-btn{
   border-radius: 15px;
   padding: 5px;
   margin-right: 3px;
 }
-#tIcon {
+.icons24 {
+  width: 24px;
+  height: 24px;
+}
+.icons28 {
+  width: 28px;
+  height: 28px;
+}
+.icons40 {
   width: 40px;
   height: 40px;
+}
+.icons36 {
+  width: 36px;
+  height: 36px;
+}
+.icons52{
+  width: 52px;
+  height: 52px;
+}
+#vidimg{
+  width: 110px;
+  height: 110px;
 }
 aside {
   display: flex;
@@ -38,28 +62,21 @@ aside {
   flex-direction: column;
   flex: 1;
 }
-#selected {
-  background-color: var(--green-soft);
-}
-a {
+#selected{background-color: var(--green-soft);}
+a{
   text-decoration: none;
   color: var(--green-dark);
 }
 #menu li {
   border-radius: 10px;
-  margin-top: 5px;
-  padding: 2px 10px;
-  margin-bottom: 5px;
+  padding: 8px 12px;
 }
 
 #menu li:last-child {
   margin-top: auto;
   padding: 0px;
 }
-.icons {
-  width: 28px;
-  height: 28px;
-}
+
 #logout {
   border: none;
   background-color: transparent;
@@ -76,13 +93,14 @@ main {
   box-sizing: border-box;
   flex: 1;
 }
-#mainheader {
+.mainheader {
   display: flex;
   align-items: center;
   list-style-type: none;
   gap: 12px;
+
 }
-#mainheader li:first-child {
+.mainheader li:first-child {
   margin-right: auto;
 }
 .note {
@@ -90,9 +108,9 @@ main {
   height: 40px;
   border: 1px solid var(--beige-deep);
   background: var(--green-soft);
-  border-radius: 5px;
+  border-radius: 5px; 
 }
-#stdImg {
+.stdImg {
   width: 40px;
   height: 40px;
   border-radius: 50%;
@@ -124,8 +142,9 @@ main {
   margin-left: auto;
   border-radius: 10px;
   padding: 0px;
+
 }
-#selec #all {
+#selec #all{
   background: var(--hunter-green);
   color: var(--snow);
 }
@@ -138,7 +157,7 @@ main {
 /* design of courses */
 #courses {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%,240px), 1fr));
   gap: 12px;
 }
 .cItem {
@@ -152,6 +171,7 @@ main {
   list-style-type: none;
   gap: 12px;
   color: var(--hunter-green);
+  
 }
 #crsInfo li:first-child {
   margin-right: auto;
@@ -171,115 +191,117 @@ main {
   background-color: var(--green-soft);
   border-radius: 8px;
 }
-h4 {
-  display: inline;
-}
-h2,
-h1 {
+
+h2,h1{
   margin: 10px 0px;
 }
-h3 {
-  margin: 0px 5px;
-}
+
 /* crs details */
-#crsbody {
+#crsbody{
   display: flex;
   flex-wrap: wrap;
   gap: 20px;
-  justify-content: space-between;
+  /* justify-content: space-between; */
   margin-top: 20px;
 }
-#cInfo {
-  flex: 1 1 300px;
-  min-width: 300px;
+#crsbody .imgback{
+  text-align: center;
+}
+#cInfo{
+  flex: 1 1 250px;
   height: fit-content;
   background-color: var(--snow);
   border-radius: 5px;
   padding: 15px;
 }
-#crsProg {
+#crsProg{
   width: 100%;
   height: 8px;
   background-color: var(--soft-beige);
   border-radius: 5px;
   margin: 10px 0px;
 }
-#progsbar {
+#progsbar{
   width: 80%;
   height: 8px;
   background-color: var(--hunter-green);
   border-radius: 5px;
 }
-#prog {
-  display: flex;
-  gap: 15px;
+.prog{
+   display: flex;
+   gap: 15px;
 }
-#lessProg {
-  width: 100%;
+.lessProg{
+  flex: 1;
+  min-width:80px;
   height: 8px;
   background-color: var(--soft-beige);
   border-radius: 5px;
   margin: 10px 0px;
 }
-#less {
+.less{
   width: 42%;
   height: 8px;
   background-color: var(--hunter-green);
   border-radius: 5px;
 }
-.timing {
+.timing{
   display: flex;
   justify-content: space-between;
   margin: 10px 0px;
 }
-#insInfo {
+#insInfo{
   display: flex;
   gap: 10px;
 }
-#details {
-  flex: 2 1 400px;
+#details{
+  flex: 2 1 500px;
   width: 100%;
   max-width: 744px;
   height: fit-content;
   background-color: var(--snow);
   border-radius: 5px;
   padding: 15px;
+  border: 1px solid var(--beige-deep);
+  overflow-x: scroll;
 }
-#crsImg {
+#crsImg{
   width: 150px;
   height: 150px;
   background-color: var(--green-soft);
   border-radius: 5px;
-}
-.imgback {
-  border-radius: 5px;
-  background-color: var(--green-soft);
-  margin-bottom: 12px;
   text-align: center;
-  padding: 10px;
+  
 }
-.mod {
+.imgback{
+  border-radius: 14px;
+  background-color: var(--green-soft);
+  margin: 12px 0px;
+  padding: 5px;
+  width: 100%;
+}
+.mod{
   display: flex;
   background-color: var(--soft-beige);
   margin: 12px 0px;
-  padding: 10px 12px;
+  padding:10px 12px ;
   border-radius: 5px;
   color: var(--green-dark);
 }
-.tags {
+.tags{
   border: 1px solid var(--green-soft);
   border-radius: 15px;
   padding: 2px 5px;
 }
-.les {
+.les{
   margin-left: auto;
 }
-#enroll {
-  width: 100%;
-  margin: 5px 0;
+#enroll{
+width: 100%;
+margin: 5px 0;
 }
 /* lesson */
-.next {
+.next{
   display: inline-block;
   width: 20px;
   height: 20px;
@@ -289,15 +311,16 @@ h3 {
   align-content: center;
   margin-right: 5px;
 }
-.innext {
+.innext{
   width: 10px;
   height: 10px;
   background-color: var(--snow);
   border: 1px solid var(--snow);
   border-radius: 50%;
-  margin: 0px 4.5px;
+  margin:0px 4.5px;
+
 }
-.notnext {
+.notnext{
   display: inline-block;
   width: 20px;
   height: 20px;
@@ -307,7 +330,7 @@ h3 {
   border: 2px solid var(--beige-deep);
   margin-left: 10px;
 }
-.check {
+.check{
   display: inline-block;
   width: 22px;
   height: 22px;
@@ -315,33 +338,30 @@ h3 {
   margin-left: 5px;
   margin-top: 12px;
 }
-.colored {
-  background-color: var(--green-soft);
-  padding: 8px 10px;
-  border-radius: 5px;
-  margin-top: 12px;
+.colored{
+background-color: var(--green-soft);
+padding: 8px 10px;
+border-radius: 5px;
+margin-top: 12px;
 }
-#vidbody {
-  flex: 2 1 400px;
+#vidbody{
+  flex: 2 1 500px;
   max-width: 744px;
   height: fit-content;
   border-radius: 5px;
   padding: 0px;
 }
-#vidback {
+#vidback{
   width: 100%;
   height: 380px;
   background: var(--hunter-green);
-  padding: 100px;
+  padding:100px;
   text-align: center;
   color: var(--snow);
   border-radius: 18px;
 }
-#vidimg {
-  width: 110px;
-  height: 110px;
-}
-.bedge {
+
+.bedge{
   border: 1px solid transparent;
   border-radius: 10px;
   padding: 5px;
@@ -352,10 +372,10 @@ h3 {
   width: fit-content;
   height: fit-content;
 }
-.badges {
-  margin: 20px 0px;
+.badges{
+  margin: 20px 0px ;
 }
-.rejected-badge {
+.rejected-badge{
   border: 1px solid transparent;
   border-radius: 15px;
   padding: 5px;
@@ -363,57 +383,227 @@ h3 {
   height: fit-content;
   font-size: 12px;
 }
-.resources {
+.resources{
   background-color: var(--snow);
   padding: 18px;
   border-radius: 10px;
-  margin: 0 0 10px;
+  margin:0 0 10px;
 }
-.res {
+.res{
   display: flex;
   list-style-type: none;
   gap: 10px;
   margin-bottom: 12px;
+
 }
-.res li:last-child {
+.res li:last-child{
   margin-left: auto;
 }
 
-#btns {
+#btns{
   display: flex;
 }
-.comp {
+.comp{
   height: 40px;
   margin: 5px 10px;
   width: fit-content;
   border: 1px solid var(--beige-deep);
 }
-#prev {
+#prev{
   margin-right: auto;
 }
-.que {
+.que{
   display: flex;
   justify-content: space-between;
   width: 100%;
   margin-top: 10px;
 }
-.field {
+.field{
   width: 100%;
   margin-bottom: 10px;
   margin-top: 5px;
 }
 /* Assignment */
-#ans {
-  height: 110px;
+#ans{
+height: 110px;
 }
-.tabs {
+.tabs{
   display: flex;
   list-style-type: none;
   justify-content: space-evenly;
   border-bottom: 1px solid var(--beige-deep);
   margin-bottom: 10px;
 }
-.selectedbtn {
+.selectedbtn{
   border-bottom: 3px solid var(--hunter-green);
   padding-bottom: 5px;
+}
+
+/*-------------------------------- dashboard ----------------------------*/
+
+.hDashboard{
+  display: flex;
+  list-style: none;
+  gap: 14px;
+  padding: 0;
+  margin: 10px 0 20px;
+  flex-wrap: wrap;
+}
+.hDashboard li {
+  flex: 1;
+}
+.dhItem{
+  background-color: var(--snow);
+  width: 100%;
+  height: 100%;
+  padding: 12px;
+  border: 1px solid var(--beige-deep);
+  border-radius: 20px;
+}
+.dhItem .imgback{
+  width: fit-content;
+}
+
+.dashbody{
+  display: flex;
+  width: 100%;
+  gap: 20px;
+  align-items: flex-start;
+  flex-wrap: wrap;
+
+}
+
+.contLearn{
+  flex: 2;
+  background-color:var(--snow);
+  padding: 18px;
+  border-radius: 14px;
+  border: 1px solid var(--beige-deep);
+}
+.contLearn .secondary-btn{
+  margin-bottom: 12px;
+padding: 12px;
+}
+.contLearn .secondary-btn .res{
+  margin: 12px 0px;
+}
+.contLearn  img.active-badge{
+  border-radius: 14px;
+  width: 72px;
+  height: 72px;
+}
+.contLearn  li.secondary-btn{
+  height: fit-content;
+  align-items: center;
+  margin-top: 20px;
+}
+.contLearn .secondary-btn .res li:nth-child(2) {
+  flex: 1;
+}
+
+.dashright{
+flex: 1;
+flex-direction: column;
+display: flex;
+}
+
+.deadlines{
+  background-color: var(--snow);
+  padding: 18px;
+  border-radius: 14px;
+  border: 1px solid var(--beige-deep);
+  margin-bottom: 12px;
+
+}
+
+.deadlines .res {
+  width: 100%;
+  margin-bottom: 10px;
+  padding: 5px;
+}
+.deadlines .res .secondary-btn{
+  width: fit-content;
+  height: fit-content;
+}
+.dashfooter{
+  margin-top: 20px;
+  border-radius: 14px;
+  height: fit-content;
+  padding: 20px 24px 5px 24px;
+}
+ .dashfooter .res:last-child {
+  margin-top: 25px;
+}
+.dashfooter .res:last-child .primary-btn{
+  margin-left: 5px;
+  margin-top: 5px;
+}
+#stars{
+  background-color: var(--snow);
+  width: fit-content;
+  border-radius: 25px;
+  padding: 4px 12px;
+  margin-top: 5px;
+}
+#stars img:last-child {
+  opacity: 0.5; /* 50% visible */
+  transition: opacity 0.3s ease;
+}
+
+/* student progress */
+table {
+  border-collapse: collapse;
+  width: 100%;
+}
+
+table thead {
+  text-align: left;
+  background-color: var(--soft-beige);
+}
+table th,
+table td {
+  padding: 10px;
+  overflow: hidden;
+}
+
+table thead :first-child {
+  border-top-left-radius: 8px;
+  border-bottom-left-radius: 8px;
+}
+
+table thead :last-child {
+  border-top-right-radius: 8px;
+  border-bottom-right-radius: 8px;
+}
+
+table tr {
+  border-bottom: 1px solid var(--beige-deep);
+}
+table thead tr{
+  border-bottom: none;
+}
+table .secondary-btn,
+table .active-badge{
+  border-radius: 15px;
+  padding:5px  10px;
+  text-align: center;
+  
+}
+table button.secondary-btn {
+  border-radius: 10px;
+  padding: 12px 6px;
+  
+}
+.field select{
+  width: 100%;
+  min-height: 44px;
+  padding: 11px 14px;
+  border: 1px solid var(--beige-deep);
+  border-radius: 8px;
+  background-color: var(--snow);
+  color: var(--green-dark);
+  font: inherit;
+}
+#deta{
+  height: 110px;
 }

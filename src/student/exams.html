@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Exams</title>
+    <link rel="stylesheet" href="../assets/css/st-exams.css" />
+  </head>
+  <body>
+    <aside>
+      <h3>
+        <img src="../assets/design-assets/icons/cap.png" id="tIcon" /> EduManage
+      </h3>
+
+      <ul id="menu">
+        <li><span>menu</span></li>
+
+        <a href="http://127.0.0.1:5500/src/student/dashboard.html"><li>
+          <img
+            src="../assets/design-assets/icons/dashboard.png"
+            class="icons"
+          />Dashboard
+        </li></a>
+
+        <a href="http://127.0.0.1:5500/src/student/course-catalog.html"><li id="selected">
+          <img
+            src="../assets/design-assets/icons/cap.png"
+            class="icons"
+          />Course catalog
+        </li></a>
+
+       <a href=""><li>
+          <img src="../assets/design-assets/icons/book.png" class="icons" />My
+          courses
+        </li></a> 
+
+        <a href="http://127.0.0.1:5500/src/student/assignments.html"><li>
+          <img
+            src="../assets/design-assets/icons/assignment.png"
+            class="icons"
+          />Assignments
+        </li></a>
+
+        <a href="http://127.0.0.1:5500/src/student/exams.html"><li>
+          <img
+            src="../assets/design-assets/icons/exam.png"
+            class="icons"
+          />Exams
+        </li></a>
+
+        <a href="http://127.0.0.1:5500/src/student/grades.html"><li>
+          <img
+            src="../assets/design-assets/icons/trophy.png"
+            class="icons"
+          />Grades
+        </li></a>
+
+        <a href="http://127.0.0.1:5500/src/student/certificates.html"><li>
+          <img
+            src="../assets/design-assets/icons/certificate.png"
+            class="icons"
+          />Certificates
+        </li></a>
+        <a href="http://127.0.0.1:5500/src/student/notifications.html"><li>
+          <img
+            src="../assets/design-assets/icons/bell.png"
+            class="icons"
+          />Notifications
+        </li></a>
+        <a href=""><li>
+          <img
+            src="../assets/design-assets/icons/profile.png"
+            class="icons"
+          />Profile
+        </li></a>
+        <!-- logout btn -->
+        <li>
+          <button id="logout">
+            <img
+              src="../assets/design-assets/icons/shield.png"
+              class="icons"
+            />Log out
+          </button>
+        </li>
+      </ul>
+    </aside>
+
+    <main>
+      <ul id="mainheader">
+        <li class="page-title">
+          <h1>Exams</h1>
+          <p>One attempt per exam . it opens only inside its time window</p>
+        </li>
+        <li>
+            <img src="../assets/design-assets/icons/bell.png" class="note" />
+        </li>
+        <li id="stdImg">
+          <img src="../assets/design-assets/icons/profile.png" class="icons" />
+        </li>
+        <li>
+          <h5>sara Ahmed</h5>
+          <p>student</p>
+        </li>
+      </ul>
+
+    
+        
+    <div class="exams-list">
+
+       
+        <div class="exam-card">
+
+        <div class="exam-icon">
+            <img src="../assets/design-assets/icons/exam.png" alt="Exam">
+        </div>
+
+        <div class="exam-info">
+            <h3>Midterm quiz . JavaScript basics</h3>
+            <p>Introduction to JavaScript . Jan 10 - Jan 12 . 30 min . 3 questions</p>
+        </div>
+
+        <div class="exam-actions">
+            <span class="exam-status available">Available</span>
+            <button class="start-btn">Start exam</button>
+        </div>
+
+      </div>
+
+
+   
+      <div class="exam-card">
+
+        <div class="exam-icon">
+            <img src="../assets/design-assets/icons/exam.png" alt="Exam">
+        </div>
+
+        <div class="exam-info">
+            <h3>Color & type check</h3>
+            <p>UI Design Basics . Opens Jan 20 . 20 min</p>
+        </div>
+
+        <div class="exam-actions">
+            <span class="exam-status upcoming">Upcoming</span>
+            <button class="disabled-btn" disabled>Not open yet</button>
+        </div>
+
+      </div>
+
+
+      
+       <div class="exam-card">
+
+        <div class="exam-icon">
+            <img src="../assets/design-assets/icons/exam.png" alt="Exam">
+        </div>
+
+        <div class="exam-info">
+            <h3>Pandas basics</h3>
+            <p>Python for Data . Taken Nov 28 . 45 min</p>
+        </div>
+
+        <div class="exam-actions">
+            <span class="exam-status completed">Completed</span>
+            <span class="exam-score">Score 17 / 20</span>
+        </div>
+
+      </div>
+
+
+       
+       <div class="exam-card">
+
+        <div class="exam-icon">
+            <img src="../assets/design-assets/icons/exam.png" alt="Exam">
+        </div>
+
+        <div class="exam-info">
+            <h3>Variables quiz</h3>
+            <p>Introduction to JavaScript . Taken Dec 10 . 15 min</p>
+        </div>
+
+        <div class="exam-actions">
+            <span class="exam-status completed">Completed</span>
+            <span class="exam-note">Results not published yet</span>
+        </div>
+
+       </div>
+
+
+
+       </main>
+  </body>
+</html>

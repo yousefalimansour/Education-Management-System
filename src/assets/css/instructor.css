@@ -1098,7 +1098,6 @@ main {
     color: #c94747;
 }
 
-/* ---- Grading panel (right) ---- */
 
 .grading-card {
     display: flex;
@@ -1220,33 +1219,16 @@ main {
     margin-top: 6px;
 }
 
-.final-grade input {
-    width: 46px;
-    height: 32px;
-    padding: 6px 2px 6px 10px;
-    border: 1px solid #e0e0e0;
-    border-right: none;
-    border-radius: 7px 0 0 7px;
-    background-color: white;
-    color: var(--green-dark);
-    font-family: inherit;
-    font-size: 11px;
-    text-align: right;
-    outline: none;
-}
 
-.final-grade input:focus {
-    border-color: var(--green-dark);
-}
 
 .final-grade > span {
     display: flex;
     align-items: center;
     height: 32px;
-    padding: 0 10px 0 1px;
+    padding:10px;
     border: 1px solid #e0e0e0;
     border-left: none;
-    border-radius: 0 7px 7px 0;
+    border-radius:7px;
     background-color: white;
     font-size: 10px;
     color: var(--green-mute);
@@ -1455,4 +1437,74 @@ main {
     color: #b64b43;
     font-size: 7px;
     line-height: 1.4;
+}
+/* page sumition */
+
+.sub-col1{
+   height:270px;
+}
+.sub-col2{
+    height:350px;
+}
+
+/* dashboard*/
+.roww{
+    display: flex;
+    width: 100%;
+    margin-bottom: 15px;
+}
+.roww div {
+    width: 30%;
+    background-color: var(--snow);
+    margin-right: 20px;
+    border-radius: 12px;
+    padding:15px;
+}
+
+.roww div img  {
+    width: 46px;
+    height: 46px;
+    background-color: hwb(0 87% 11%);
+    border-radius: 5px;
+    padding: 5px;
+    margin-bottom: 6px;
+}
+.roww div span{
+    font-size: 20px;
+    font-weight: bold;
+}
+.roww div small{
+    display: block;
+    margin-bottom: 10px;
+}
+.roww div strong{
+    color: var(--green-dark);
+}
+
+
+.row22{
+    display: inline;
+}
+.pending-sub{
+    background-color: var(--snow);
+    width:570px;
+    height: 250px;
+    border-radius: 12px;
+}
+.pending-sub h3{
+padding: 12px;
+margin-bottom:5px;
+}
+table{
+    width: 100%;
+    align-items: center;
+    text-align: center;
+    margin: 15px;
+    padding: 15px;
+}
+table th{
+    background-color: var(--amber);
+    margin-right: 0;
+    height: 20px;
+    border-radius: 6px;
 }

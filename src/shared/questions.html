@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Questions - EduManage</title>
+    <link rel="stylesheet" href="../assets/css/global.css" />
+    <link rel="stylesheet" href="../assets/css/shared.css" />
+  </head>
+  <body>
+    <div class="main">
+      <header class="topbar">
+        <div>
+          <h1 class="text-h1">Student questions</h1>
+          <p class="text-caption">Answer questions from your course students</p>
+        </div>
+        <div class="topbar-user">
+          <a href="../student/notifications.html" class="topbar-bell">
+            <img src="../assets/design-assets/icons/bell.png" alt="" />
+          </a>
+          <span class="avatar">YM</span>
+          <div>
+            <p class="text-body-strong">Yousef mansour</p>
+            <p class="text-caption">Instructor</p>
+          </div>
+        </div>
+      </header>
+
+      <main class="page-content questions-page">
+        <section class="card std-questions">
+          <h2 class="text-h2">All questions</h2>
+          <ul class="questions">
+            <li class="question selected">
+              <span class="avatar">SA</span>
+              <div class="question-text">
+                <p class="text-body-strong">Sara Ahmed</p>
+                <p class="text-body">Why do we use const instead of var?</p>
+                <p class="text-caption">Lesson 3 · 2 h ago</p>
+              </div>
+              <span class="badge pending-badge">Open</span>
+            </li>
+
+            <li class="question">
+              <span class="avatar">OK</span>
+              <div class="question-text">
+                <p class="text-body-strong">Omar Khaled</p>
+                <p class="text-body">What is the difference between == and ===?</p>
+                <p class="text-caption">Lesson 2 · yesterday</p>
+              </div>
+              <span class="badge active-badge">Answered</span>
+            </li>
+          </ul>
+        </section>
+
+        <section class="card answer-questions">
+          <div class="question-head">
+            <span class="avatar">SA</span>
+            <div>
+              <p class="text-body-strong">Sara Ahmed</p>
+              <p class="text-caption">JavaScript Basics · Lesson 3</p>
+            </div>
+          </div>
+          <p class="asked-question">Why do we use const instead of var?</p>
+
+          <form id="answer-form" class="answer-form">
+            <div class="field">
+              <label for="question-answer">Your answer</label>
+              <textarea name="answer" id="question-answer" rows="6" required></textarea>
+            </div>
+            <button type="submit" class="primary-btn">Send answer</button>
+          </form>
+        </section>
+      </main>
+    </div>
+  </body>
+</html>

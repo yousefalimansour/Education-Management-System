@@ -396,3 +396,29 @@ button {
   border-radius: 16px;
   padding: 24px;
 }
+
+
+.field textarea,
+.field select{
+  width: 100%;
+  padding: 11px 14px;
+  border: 1px solid var(--beige-deep);
+  border-radius: 8px;
+  background-color: var(--snow);
+  color: var(--green-dark);
+  font: inherit;
+}
+
+.field select{
+  min-height: 44px;
+}
+
+.field textarea{
+  resize: vertical;
+}
+
+.field textarea:focus,
+.field select:focus{
+  border-color: var(--hunter-green);
+  outline: 2px solid var(--green-soft);
+}

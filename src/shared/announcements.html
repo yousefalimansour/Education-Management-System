@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Announcements - EduManage</title>
+    <link rel="stylesheet" href="../assets/css/global.css">
+    <link rel="stylesheet" href="../assets/css/shared.css">
+</head>
+<body>
+    <div class="main">
+        <header class="topbar">
+            <div class="topbar-title">
+                <h1 class="text-h1">Announcements</h1>
+                <p class="text-caption">Publishing an announcement sends a notification to its audience</p>
+            </div>
+            <div class="topbar-user">
+                <a href="../student/notifications.html" class="topbar-bell">
+                    <img src="../assets/design-assets/icons/bell.png" alt="">
+                </a>
+                <span class="avatar">YM</span>
+            <div>
+            <p class="text-body-strong">Yousef mansour</p> 
+            <p class="text-caption">Admin</p>
+            </div>
+            </div>
+            
+        </header>
+        <main class="page-content announce-page">
+            <section class="card announce-list">
+                <h2 class="text-h2">All announcements</h2>
+                <ul id="announce-list">
+                    <li class="announce-item">
+                        <img src="../assets/design-assets/icons/megaphone.png" class="announce-icon" alt="">
+                        <div class="announce-text">
+                            <p class="text-body-strong">Lab moved to thursday</p>
+                            <p class="text-caption">student . jul 10, 2026</p>
+                        </div>
+                        <span class="badge pending-badge">Students</span>
+                        <label class="toggle-switch">
+                            <input type="checkbox" checked >
+                            <span class="slider"></span>
+                        </label>
+                        <button type="button" class="ghost-btn small-btn">
+                            Edit
+                        </button>
+                        <button type="button" class="danger-btn small-btn">
+                            Delete
+                        </button>
+                    </li>
+
+                </ul>
+
+            </section>
+
+            <section class="card announce-form">
+                <h2 class="text-h2">New announcement</h2>
+
+                <form id="announce-form">
+                    <div class="field">
+                        <label for="announce-title">Title</label>
+                        <input type="text" id="announce-title" name="title" placeholder="Exam" required>
+                    </div>
+
+                       <div class="field">
+                        <label for="announce-message">Message</label>
+                        <textarea id="announce-message" name="message" rows="5" required></textarea>
+                       </div>
+
+
+                       <div class="field">
+                        <label for="announce-audience">Audience</label>
+                        <select name="audience" id="announce-audience">
+                            <option value="all">All users</option>
+                            <option value="student">Students</option>
+                            <option value="instructor">Instructors</option>
+                            <option value="ta">Teaching assistants</option>
+                        </select>
+                       </div>
+
+                       <label class="announce-publish">
+                            <span class="toggle-switch">
+                                <input type="checkbox" id="announce-publish" name="publish" checked>
+                                <span class="slider"></span>
+                            </span>
+                            Publish now and notify users
+                       </label>
+
+                       <p id="announce-error" class="error-text" hidden>Title and message are required</p>
+
+                       <div class="announce-actions">
+                        <button type="reset" class="secondary-btn">Cancel</button>
+                        <button type="submit" class="primary-btn">Publish</button> 
+                       </div>
+                </form>
+
+            </section>
+        </main>
+    </div>
+</body>
+</html>

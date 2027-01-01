@@ -1,0 +1,22 @@
+[
+  {
+    "id": 0,
+    "courseId": 0,
+    "studentId": 5,
+    "reportedBy": 3,
+    "type": "inactivity",
+    "note": "No lesson completed since 6 November",
+    "status": "open",
+    "createdAt": "2026-12-20T10:00:00Z"
+  },
+  {
+    "id": 1,
+    "courseId": 0,
+    "studentId": 4,
+    "reportedBy": 3,
+    "type": "technical",
+    "note": "Could not open a lesson",
+    "status": "resolved",
+    "createdAt": "2026-11-07T10:00:00Z"
+  }
+]

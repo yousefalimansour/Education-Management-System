@@ -1,0 +1,75 @@
+[
+  {
+    "id": 0,
+    "examId": 0,
+    "studentId": 4,
+    "startedAt": "2026-12-10T10:00:00Z",
+    "submittedAt": "2026-12-10T10:12:00Z",
+    "status": "graded",
+    "score": 18,
+    "answers": [
+      {
+        "questionId": 0,
+        "answer": "class",
+        "marksAwarded": 5
+      },
+      {
+        "questionId": 1,
+        "answer": "false",
+        "marksAwarded": 5
+      },
+      {
+        "questionId": 2,
+        "answer": "the object calling the method",
+        "marksAwarded": 8
+      }
+    ]
+  },
+  {
+    "id": 1,
+    "examId": 0,
+    "studentId": 5,
+    "startedAt": "2026-12-10T11:00:00Z",
+    "submittedAt": "2026-12-10T11:18:00Z",
+    "status": "submitted",
+    "score": null,
+    "answers": [
+      {
+        "questionId": 0,
+        "answer": "class",
+        "marksAwarded": 5
+      },
+      {
+        "questionId": 1,
+        "answer": "true",
+        "marksAwarded": 0
+      },
+      {
+        "questionId": 2,
+        "answer": "the class",
+        "marksAwarded": null
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "examId": 2,
+    "studentId": 4,
+    "startedAt": "2026-11-25T10:00:00Z",
+    "submittedAt": "2026-11-25T10:20:00Z",
+    "status": "graded",
+    "score": 20,
+    "answers": [
+      {
+        "questionId": 4,
+        "answer": "<a>",
+        "marksAwarded": 10
+      },
+      {
+        "questionId": 5,
+        "answer": "true",
+        "marksAwarded": 10
+      }
+    ]
+  }
+]

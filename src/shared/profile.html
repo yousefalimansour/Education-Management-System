@@ -11,70 +11,7 @@
 
 <body>
     <div class="app">
-        <aside class="sidebar">
-            <div class="sidebar-logo">
-                <img src="../assets/design-assets/icons/cap.png" alt="">
-                <span>EduManage</span>
-            </div>
-            <p class="nav-label">Menu</p>
-
-            <nav>
-                <ul class="nav-list">
-                    <li>
-                        <a href="../student/dashboard.html" class="nav-link">
-                            <img src="../assets/design-assets/icons/dashboard.png" alt="">
-                            Dashboard</a>
-                    </li>
-                    <li>
-                        <a href="../student/course-catalog.html" class="nav-link">
-                            <img src="../assets/design-assets/icons/cap.png" alt="" />
-                            course catalog</a>
-                    </li>
-                    <li>
-                        <a href="../student/lesson.html" class="nav-link">
-                            <img src="../assets/design-assets/icons/book.png" alt="" />
-                            My courses</a>
-                    </li>
-                    <li>
-                        <a href="../student/assignments.html" class="nav-link">
-                            <img src="../assets/design-assets/icons/assignment.png" alt="" />
-                            Assignments</a>
-                    </li>
-                    <li>
-                        <a href="../student/exams.html" class="nav-link">
-                            <img src="../assets/design-assets/icons/exam.png" alt="" />
-                            Exams</a>
-                    </li>
-                    <li>
-                        <a href="../student/grades.html" class="nav-link">
-                            <img src="../assets/design-assets/icons/trophy.png" alt="" />
-                            Grades</a>
-                    </li>
-                    <li>
-                        <a href="../student/certificates.html" class="nav-link">
-                            <img src="../assets/design-assets/icons/certificate.png" alt="" />
-                            Certificates</a>
-                    </li>
-                    <li>
-                        <a href="../student/notifications.html" class="nav-link">
-                            <img src="../assets/design-assets/icons/bell.png" alt="">
-                            Notifications</a>
-                    </li>
-                    <li>
-                        <a href="../shared/profile.html" class="nav-link">
-                            <img src="../assets/design-assets/icons/profile.png" alt="">
-                            Profile</a>
-                    </li>
-                </ul>
-            </nav>
-
-
-            <button type="button" class="logout-btn" id="logout-btn">
-                <img src="../assets/design-assets/icons/shield.png" alt="">
-                                <span>Log out</span>
-
-            </button>
-        </aside>
+        <aside class="sidebar" id="sidebar"></aside>
 
 
         <div class="main">
@@ -88,10 +25,10 @@
                     <a href="../student/notifications.html" class="topbar-bell" aria-label="Notifications">
                         <img src="../assets/design-assets/icons/bell.png" alt="">
                     </a>
-                    <span class="avatar">SA</span>
+                    <span class="avatar" id="topbar-avatar">SA</span>
                     <div>
-                        <p class="text-body-strong">Sara Ahmed</p>
-                        <p class="text-caption">Student</p>
+                        <p class="text-body-strong" id="topbar-name">Sara Ahmed</p>
+                        <p class="text-caption" id="topbar-role">Student</p>
                     </div>
                 </div>
 
@@ -157,6 +94,8 @@
     </div>
     </div>
 
+    <script src="../assets/js/storage.js"></script>
+    <script src="../assets/js/layout.js"></script>
 </body>
 
 </html>

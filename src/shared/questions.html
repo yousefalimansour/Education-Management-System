@@ -8,6 +8,9 @@
     <link rel="stylesheet" href="../assets/css/shared.css" />
   </head>
   <body>
+    <div class="app">
+    <aside class="sidebar" id="sidebar"></aside>
+
     <div class="main">
       <header class="topbar">
         <div>
@@ -18,10 +21,10 @@
           <a href="../student/notifications.html" class="topbar-bell">
             <img src="../assets/design-assets/icons/bell.png" alt="" />
           </a>
-          <span class="avatar">YM</span>
+          <span class="avatar" id="topbar-avatar">YM</span>
           <div>
-            <p class="text-body-strong">Yousef mansour</p>
-            <p class="text-caption">Instructor</p>
+            <p class="text-body-strong" id="topbar-name">Yousef mansour</p>
+            <p class="text-caption" id="topbar-role">Instructor</p>
           </div>
         </div>
       </header>
@@ -72,5 +75,8 @@
         </section>
       </main>
     </div>
-  </body>
+    </div>
+    <script src="../assets/js/storage.js"></script>
+    <script src="../assets/js/layout.js"></script>
+</body>
 </html>

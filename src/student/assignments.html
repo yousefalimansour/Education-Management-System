@@ -7,83 +7,7 @@
     <link rel="stylesheet" href="../assets/css/student.css" />
   </head>
   <body>
-    <aside>
-      <h2 class="text-h2">
-        <img src="../assets/design-assets/icons/cap.png" class="icons40" /> EduManage
-      </h2>
-
-      <ul id="menu" class="text-body">
-        <li><span>menu</span></li>
-
-        <a href="http://127.0.0.1:5500/src/student/dashboard.html"><li>
-          <img
-            src="../assets/design-assets/icons/dashboard.png"
-            class="icons28"
-          />Dashboard
-        </li></a>
-
-        <a href="http://127.0.0.1:5500/src/student/course-catalog.html"><li>
-          <img
-            src="../assets/design-assets/icons/cap.png"
-            class="icons28"
-          />Course catalog
-        </li></a>
-
-       <a href="http://127.0.0.1:5500/src/student/lesson.html"><li>
-          <img src="../assets/design-assets/icons/book.png" class="icons28" />My
-          courses
-        </li></a> 
-
-        <a href="http://127.0.0.1:5500/src/student/assignments.html"><li id="selected">
-          <img
-            src="../assets/design-assets/icons/assignment.png"
-            class="icons28"
-          />Assignments
-        </li></a>
-
-        <a href="http://127.0.0.1:5500/src/student/exams.html"><li>
-          <img
-            src="../assets/design-assets/icons/exam.png"
-            class="icons28"
-          />Exams
-        </li></a>
-
-        <a href="http://127.0.0.1:5500/src/student/grades.html"><li>
-          <img
-            src="../assets/design-assets/icons/trophy.png"
-            class="icons28"
-          />Grades
-        </li></a>
-
-        <a href="http://127.0.0.1:5500/src/student/certificates.html"><li>
-          <img
-            src="../assets/design-assets/icons/certificate.png"
-            class="icons28"
-          />Certificates
-        </li></a>
-        <a href="http://127.0.0.1:5500/src/student/notifications.html"><li>
-          <img
-            src="../assets/design-assets/icons/bell.png"
-            class="icons28"
-          />Notifications
-        </li></a>
-        <a href=""><li>
-          <img
-            src="../assets/design-assets/icons/profile.png"
-            class="icons28"
-          />Profile
-        </li></a>
-        <!-- logout btn -->
-        <li>
-          <button id="logout">
-            <img
-              src="../assets/design-assets/icons/shield.png"
-              class="icons28"
-            />Log out
-          </button>
-        </li>
-      </ul>
-    </aside>
+    <aside class="sidebar" id="sidebar"></aside>
 
     <main>
       <ul class="mainheader">
@@ -95,11 +19,11 @@
             <img src="../assets/design-assets/icons/bell.png" class="note" />
         </li>
         <li class="stdImg">
-          <img src="../assets/design-assets/icons/profile.png" class="icons28" />
+          <span class="topbar-initials" id="topbar-avatar"></span>
         </li>
         <li>
-          <h5>sara Ahmed</h5>
-          <p class="text-caption">student</p>
+          <h5 id="topbar-name">sara Ahmed</h5>
+          <p class="text-caption" id="topbar-role">student</p>
         </li>
       </ul>
       </div>
@@ -168,5 +92,8 @@
     </div>
       </div>
     </main>
-  </body>
+      <script src="../assets/js/storage.js"></script>
+    <script src="../assets/js/layout.js"></script>
+    <script>loadLayout('student');</script>
+</body>
 </html>

@@ -262,6 +262,8 @@ button {
 }
 
 .sidebar {
+  width: 248px;
+  flex-shrink: 0;
   position: sticky;
   top: 0;
   height: 100vh;
@@ -421,4 +423,12 @@ button {
 .field select:focus{
   border-color: var(--hunter-green);
   outline: 2px solid var(--green-soft);
+}
+
+/* ---------------- initials in team avatar circles (layout.js) ---------------- */
+.topbar-initials {
+  line-height: 40px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--hunter-green);
 }

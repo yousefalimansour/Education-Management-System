@@ -1,0 +1,29 @@
+[
+  {
+    "id": 0,
+    "courseId": 0,
+    "title": "Build a class",
+    "instructions": "Create a Student class",
+    "deadline": "2026-12-15T23:59:00Z",
+    "maxGrade": 20,
+    "links": []
+  },
+  {
+    "id": 1,
+    "courseId": 0,
+    "title": "Inheritance task",
+    "instructions": "Extend a Person class",
+    "deadline": "2027-01-20T23:59:00Z",
+    "maxGrade": 20,
+    "links": []
+  },
+  {
+    "id": 2,
+    "courseId": 1,
+    "title": "Portfolio page",
+    "instructions": "Build a one-page portfolio",
+    "deadline": "2026-11-15T23:59:00Z",
+    "maxGrade": 20,
+    "links": []
+  }
+]

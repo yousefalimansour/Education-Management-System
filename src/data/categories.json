@@ -1,0 +1,20 @@
+[
+  {
+    "id": 0,
+    "name": "Programming",
+    "description": "Coding courses",
+    "createdAt": "2026-08-20T10:00:00Z"
+  },
+  {
+    "id": 1,
+    "name": "Design",
+    "description": "UI and UX courses",
+    "createdAt": "2026-08-20T10:00:00Z"
+  },
+  {
+    "id": 2,
+    "name": "Databases",
+    "description": "Unused, so it can be deleted",
+    "createdAt": "2026-08-20T10:00:00Z"
+  }
+]

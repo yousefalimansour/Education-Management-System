@@ -1,0 +1,22 @@
+[
+  {
+    "id": 0,
+    "courseId": 0,
+    "lessonId": 1,
+    "studentId": 4,
+    "question": "Can a class have no constructor?",
+    "answer": "Yes, JavaScript adds a default one.",
+    "answeredBy": 3,
+    "createdAt": "2026-11-09T10:00:00Z"
+  },
+  {
+    "id": 1,
+    "courseId": 0,
+    "lessonId": null,
+    "studentId": 5,
+    "question": "Will Quiz 2 include inheritance?",
+    "answer": "",
+    "answeredBy": null,
+    "createdAt": "2026-12-31T12:00:00Z"
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "id": 0,
+    "userId": 4,
+    "type": "assignment",
+    "message": "New assignment: Inheritance task",
+    "isRead": false,
+    "createdAt": "2026-12-28T10:00:00Z"
+  },
+  {
+    "id": 1,
+    "userId": 4,
+    "type": "grade",
+    "message": "Your grade for Build a class is published",
+    "isRead": true,
+    "createdAt": "2026-12-18T10:00:00Z"
+  },
+  {
+    "id": 2,
+    "userId": 5,
+    "type": "deadline",
+    "message": "Inheritance task is due on 20 January",
+    "isRead": false,
+    "createdAt": "2026-12-31T10:00:00Z"
+  }
+]

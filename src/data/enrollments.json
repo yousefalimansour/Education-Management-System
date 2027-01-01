@@ -1,0 +1,65 @@
+[
+  {
+    "id": 0,
+    "courseId": 0,
+    "studentId": 4,
+    "status": "approved",
+    "enrolledAt": "2026-10-28T11:00:00Z"
+  },
+  {
+    "id": 1,
+    "courseId": 1,
+    "studentId": 4,
+    "status": "approved",
+    "enrolledAt": "2026-08-28T11:00:00Z"
+  },
+  {
+    "id": 2,
+    "courseId": 0,
+    "studentId": 5,
+    "status": "approved",
+    "enrolledAt": "2026-10-28T11:00:00Z"
+  },
+  {
+    "id": 3,
+    "courseId": 2,
+    "studentId": 5,
+    "status": "pending",
+    "enrolledAt": "2026-12-30T11:00:00Z"
+  },
+  {
+    "id": 4,
+    "courseId": 0,
+    "studentId": 6,
+    "status": "rejected",
+    "enrolledAt": "2026-10-28T11:00:00Z"
+  },
+  {
+    "id": 5,
+    "courseId": 1,
+    "studentId": 6,
+    "status": "approved",
+    "enrolledAt": "2026-08-28T11:00:00Z"
+  },
+  {
+    "id": 6,
+    "courseId": 2,
+    "studentId": 6,
+    "status": "approved",
+    "enrolledAt": "2026-12-30T11:00:00Z"
+  },
+  {
+    "id": 7,
+    "courseId": 0,
+    "studentId": 9,
+    "status": "approved",
+    "enrolledAt": "2026-10-28T11:00:00Z"
+  },
+  {
+    "id": 8,
+    "courseId": 0,
+    "studentId": 10,
+    "status": "pending",
+    "enrolledAt": "2026-10-28T11:00:00Z"
+  }
+]

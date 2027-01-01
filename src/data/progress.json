@@ -1,0 +1,44 @@
+[
+  {
+    "id": 0,
+    "studentId": 4,
+    "lessonId": 0,
+    "completed": true,
+    "completedAt": "2026-11-05T09:00:00Z"
+  },
+  {
+    "id": 1,
+    "studentId": 4,
+    "lessonId": 1,
+    "completed": true,
+    "completedAt": "2026-11-08T09:00:00Z"
+  },
+  {
+    "id": 2,
+    "studentId": 4,
+    "lessonId": 3,
+    "completed": true,
+    "completedAt": "2026-09-10T09:00:00Z"
+  },
+  {
+    "id": 3,
+    "studentId": 4,
+    "lessonId": 4,
+    "completed": true,
+    "completedAt": "2026-09-20T09:00:00Z"
+  },
+  {
+    "id": 4,
+    "studentId": 5,
+    "lessonId": 0,
+    "completed": true,
+    "completedAt": "2026-11-06T09:00:00Z"
+  },
+  {
+    "id": 5,
+    "studentId": 6,
+    "lessonId": 3,
+    "completed": true,
+    "completedAt": "2026-09-12T09:00:00Z"
+  }
+]

@@ -1,0 +1,56 @@
+[
+  {
+    "id": 0,
+    "examId": 0,
+    "type": "mcq",
+    "text": "Which keyword creates a class?",
+    "options": ["function", "class", "object"],
+    "correctAnswer": "class",
+    "marks": 5
+  },
+  {
+    "id": 1,
+    "examId": 0,
+    "type": "true_false",
+    "text": "A class can have two constructors.",
+    "options": ["true", "false"],
+    "correctAnswer": "false",
+    "marks": 5
+  },
+  {
+    "id": 2,
+    "examId": 0,
+    "type": "short",
+    "text": "What does 'this' refer to in a method?",
+    "options": [],
+    "correctAnswer": "the current object",
+    "marks": 10
+  },
+  {
+    "id": 3,
+    "examId": 1,
+    "type": "mcq",
+    "text": "Which keyword inherits from a class?",
+    "options": ["inherits", "extends", "super"],
+    "correctAnswer": "extends",
+    "marks": 5
+  },
+  {
+    "id": 4,
+    "examId": 2,
+    "type": "mcq",
+    "text": "Which tag creates a link?",
+    "options": ["<link>", "<a>", "<href>"],
+    "correctAnswer": "<a>",
+    "marks": 10
+  },
+  {
+    "id": 5,
+    "examId": 2,
+    "type": "true_false",
+    "text": "CSS stands for Cascading Style Sheets.",
+    "options": ["true", "false"],
+    "correctAnswer": "true",
+    "marks": 10
+  }
+]

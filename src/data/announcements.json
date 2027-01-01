@@ -1,0 +1,22 @@
+[
+  {
+    "id": 0,
+    "courseId": null,
+    "authorId": 0,
+    "title": "Welcome",
+    "message": "The new term starts soon.",
+    "audience": "students",
+    "isPublished": true,
+    "createdAt": "2026-12-30T10:00:00Z"
+  },
+  {
+    "id": 1,
+    "courseId": 0,
+    "authorId": 1,
+    "title": "Quiz 2 date",
+    "message": "Quiz 2 is on 1 February.",
+    "audience": "students",
+    "isPublished": true,
+    "createdAt": "2026-12-31T10:00:00Z"
+  }
+]

@@ -464,3 +464,193 @@ table tfoot tr:last-child {
   align-items: center;
   gap: 5px;
 }
+
+/* ------------------------- dashboard page--------------------  */
+
+.small-cards {
+  display: grid;
+  grid-template-columns: 270px 270px 270px 270px;
+  gap: 20px;
+  margin: 30px 0px;
+}
+
+.small-card {
+  background-color: var(--snow);
+  border-radius: 15px;
+  padding: 15px;
+  border: 1px solid var(--beige-deep);
+}
+
+.small-card-img {
+  background-color: var(--green-soft);
+  width: 60px;
+  height: 60px;
+  margin-bottom: 15px;
+  border-radius: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.small-card-img img {
+  width: 80%;
+}
+
+.text-focus {
+  margin-top: 15px;
+
+  color: var(--hunter-green);
+}
+
+#dashboard-mid-sec {
+  display: flex;
+  gap: 20px;
+  align-items: start;
+}
+
+#progress-sec {
+  background-color: var(--snow);
+  display: inline-block;
+  padding: 20px;
+  border-radius: 20px;
+  border: 1px solid var(--beige-deep);
+  width: 560px;
+}
+
+.div-progress {
+  margin: 15px 0px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.div-progress .db-progress-bar {
+  width: 70%;
+}
+
+.db-progress-bar .progress-bar {
+  width: 90%;
+}
+
+#pending-app-sec {
+  background-color: var(--snow);
+  display: inline-block;
+  padding: 20px;
+  border-radius: 20px;
+  border: 1px solid var(--beige-deep);
+  width: 560px;
+}
+
+#pending-header {
+  display: flex;
+  justify-content: space-between;
+}
+
+.pendding-element {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 10px;
+}
+.pendding-element .actions {
+  display: flex;
+  justify-content: end;
+  gap: 0px 10px;
+}
+.details {
+  display: flex;
+  align-items: center;
+}
+
+.details img {
+  width: 40px;
+  height: 40px;
+}
+
+.details div {
+  display: inline-block;
+  padding-left: 10px;
+}
+
+#recent-enrollment {
+  background-color: var(--snow);
+  border-radius: 15px;
+  padding: 20px;
+  box-sizing: border-box;
+  margin-top: 20px;
+}
+
+#recent-enrollment #header {
+  display: flex;
+  justify-content: space-between;
+  margin: 10px 0px;
+}
+
+/* --------------------- amanage courses ---------------------------------- */
+#create-course {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  align-items: start;
+  margin: 30px 0px;
+}
+
+#course-form {
+  width: 70%;
+  background-color: var(--snow);
+  border-radius: 15px;
+  padding: 20px;
+}
+
+#course-form #form-header {
+  display: flex;
+  justify-content: left;
+  align-items: center;
+  gap: 10px;
+}
+
+#course-form #form-header img {
+  width: 50px;
+  margin-bottom: 10px;
+}
+
+#course-form #form-body {
+  display: grid;
+  grid-template-columns: auto auto;
+  gap: 20px;
+}
+
+#course-form #desc {
+  grid-column: span 2;
+}
+
+#course-form #description {
+  height: 100px;
+}
+
+#ta-toggle {
+  display: flex;
+  justify-content: left;
+}
+
+#publish-toggle {
+  display: flex;
+  justify-content: right;
+}
+
+#course-form #form-footer {
+  display: flex;
+  justify-content: right;
+  margin-top: 20px;
+}
+
+#create-course .course-card {
+  width: calc(30% - 20px);
+}
+
+#create-course .course-card button {
+  width: 100%;
+}
+
+#create-course .course-card .crs-img {
+  margin-top: 10px;
+}

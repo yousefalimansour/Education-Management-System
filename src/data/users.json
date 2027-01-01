@@ -1,0 +1,123 @@
+[
+  {
+    "id": 0,
+    "fullName": "Mahmoud Farouk",
+    "email": "admin@lms.com",
+    "password": "Admin@123",
+    "role": "admin",
+    "phone": "01012345670",
+    "imageUrl": "https://i.pravatar.cc/150?img=1",
+    "status": "active",
+    "createdAt": "2026-08-01T10:00:00Z"
+  },
+  {
+    "id": 1,
+    "fullName": "Omar Hassan",
+    "email": "omar.hassan@lms.com",
+    "password": "Inst@123",
+    "role": "instructor",
+    "phone": "01123456781",
+    "imageUrl": "https://i.pravatar.cc/150?img=2",
+    "status": "active",
+    "createdAt": "2026-08-05T10:00:00Z"
+  },
+  {
+    "id": 2,
+    "fullName": "Mona Adel",
+    "email": "mona.adel@lms.com",
+    "password": "Inst@123",
+    "role": "instructor",
+    "phone": "01234567892",
+    "imageUrl": "https://i.pravatar.cc/150?img=3",
+    "status": "active",
+    "createdAt": "2026-08-06T10:00:00Z"
+  },
+  {
+    "id": 3,
+    "fullName": "Youssef Nabil",
+    "email": "youssef.nabil@lms.com",
+    "password": "Ta@12345",
+    "role": "ta",
+    "phone": "01545678903",
+    "imageUrl": "https://i.pravatar.cc/150?img=4",
+    "status": "active",
+    "createdAt": "2026-08-10T10:00:00Z"
+  },
+  {
+    "id": 4,
+    "fullName": "Sara Ali",
+    "email": "sara@lms.com",
+    "password": "Stud@123",
+    "role": "student",
+    "phone": "01056789014",
+    "imageUrl": "https://i.pravatar.cc/150?img=5",
+    "status": "active",
+    "createdAt": "2026-08-20T10:00:00Z"
+  },
+  {
+    "id": 5,
+    "fullName": "Ahmed Samir",
+    "email": "ahmed.samir@lms.com",
+    "password": "Stud@123",
+    "role": "student",
+    "phone": "01167890125",
+    "imageUrl": "https://i.pravatar.cc/150?img=6",
+    "status": "active",
+    "createdAt": "2026-08-22T10:00:00Z"
+  },
+  {
+    "id": 6,
+    "fullName": "Nour Khaled",
+    "email": "nour.khaled@lms.com",
+    "password": "Stud@123",
+    "role": "student",
+    "phone": "01278901236",
+    "imageUrl": "https://i.pravatar.cc/150?img=7",
+    "status": "active",
+    "createdAt": "2026-08-25T10:00:00Z"
+  },
+  {
+    "id": 7,
+    "fullName": "Karim Fathy",
+    "email": "karim.fathy@lms.com",
+    "password": "Stud@123",
+    "role": "student",
+    "phone": "01589012347",
+    "imageUrl": "https://i.pravatar.cc/150?img=8",
+    "status": "inactive",
+    "createdAt": "2026-08-27T10:00:00Z"
+  },
+  {
+    "id": 8,
+    "fullName": "Salma Tarek",
+    "email": "salma.tarek@lms.com",
+    "password": "Ta@12345",
+    "role": "ta",
+    "phone": "01090123458",
+    "imageUrl": "https://i.pravatar.cc/150?img=9",
+    "status": "active",
+    "createdAt": "2026-09-02T10:00:00Z"
+  },
+  {
+    "id": 9,
+    "fullName": "Hana Mostafa",
+    "email": "hana.mostafa@lms.com",
+    "password": "Stud@123",
+    "role": "student",
+    "phone": "01111223344",
+    "imageUrl": "https://i.pravatar.cc/150?img=10",
+    "status": "active",
+    "createdAt": "2026-10-15T10:00:00Z"
+  },
+  {
+    "id": 10,
+    "fullName": "Ali Ibrahim",
+    "email": "ali.ibrahim@lms.com",
+    "password": "Stud@123",
+    "role": "student",
+    "phone": "01255667788",
+    "imageUrl": "https://i.pravatar.cc/150?img=11",
+    "status": "active",
+    "createdAt": "2026-12-28T10:00:00Z"
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "id": 0,
+    "courseId": 0,
+    "title": "Quiz 1",
+    "durationMinutes": 20,
+    "startAt": "2026-12-10T09:00:00Z",
+    "endAt": "2026-12-10T21:00:00Z",
+    "isPublished": true,
+    "resultsPublished": true
+  },
+  {
+    "id": 1,
+    "courseId": 0,
+    "title": "Quiz 2",
+    "durationMinutes": 20,
+    "startAt": "2027-02-01T09:00:00Z",
+    "endAt": "2027-02-01T21:00:00Z",
+    "isPublished": true,
+    "resultsPublished": false
+  },
+  {
+    "id": 2,
+    "courseId": 1,
+    "title": "Final Exam",
+    "durationMinutes": 30,
+    "startAt": "2026-11-25T09:00:00Z",
+    "endAt": "2026-11-25T21:00:00Z",
+    "isPublished": true,
+    "resultsPublished": true
+  }
+]

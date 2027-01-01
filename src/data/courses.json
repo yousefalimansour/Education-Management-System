@@ -1,0 +1,58 @@
+[
+  {
+    "id": 0,
+    "title": "JavaScript OOP",
+    "description": "Classes and objects",
+    "categoryId": 0,
+    "instructorId": 1,
+    "taIds": [3],
+    "taCanGrade": true,
+    "capacity": 30,
+    "imageUrl": "",
+    "startDate": "2026-11-01",
+    "endDate": "2027-02-28",
+    "isPublished": true
+  },
+  {
+    "id": 1,
+    "title": "HTML & CSS",
+    "description": "Web page basics",
+    "categoryId": 0,
+    "instructorId": 1,
+    "taIds": [3],
+    "taCanGrade": true,
+    "capacity": 25,
+    "imageUrl": "",
+    "startDate": "2026-09-01",
+    "endDate": "2026-11-30",
+    "isPublished": true
+  },
+  {
+    "id": 2,
+    "title": "UI Design Basics",
+    "description": "Layout and color",
+    "categoryId": 1,
+    "instructorId": 2,
+    "taIds": [8],
+    "taCanGrade": false,
+    "capacity": 20,
+    "imageUrl": "",
+    "startDate": "2027-01-10",
+    "endDate": "2027-04-10",
+    "isPublished": true
+  },
+  {
+    "id": 3,
+    "title": "Advanced JavaScript",
+    "description": "Draft course",
+    "categoryId": 0,
+    "instructorId": 2,
+    "taIds": [],
+    "taCanGrade": false,
+    "capacity": 15,
+    "imageUrl": "",
+    "startDate": "2027-03-01",
+    "endDate": "2027-05-30",
+    "isPublished": false
+  }
+]

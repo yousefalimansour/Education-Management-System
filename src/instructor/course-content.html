@@ -1,0 +1,292 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Course-Content</title>
+    <link rel="stylesheet" href="../assets/css/instructor.css" />
+  </head>
+  <body>
+    <aside>
+      <h3>
+        <img src="../assets/design-assets/icons/cap.png" id="tIcon" /> EduManage
+      </h3>
+
+      <ul id="menu">
+        <li><span>menu</span></li>
+
+        <a href=""><li>
+          <img
+            src="../assets/design-assets/icons/dashboard.png"
+            class="icons"
+          />Dashboard
+        </li></a>
+
+         <a href="http://127.0.0.1:5500/src/instructor/my-courses.html"><li>
+          <img src="../assets/design-assets/icons/book.png" class="icons"  />
+          My courses
+        </li></a> 
+
+        <a href="http://127.0.0.1:5500/src/instructor/course-content.html"><li id="selected">
+          <img
+            src="../assets/design-assets/icons/idea.png"
+            class="icons"
+          />Content
+        </li></a>
+
+        <a href="http://127.0.0.1:5500/src/instructor/assignments.html"><li>
+          <img
+            src="../assets/design-assets/icons/assignment.png"
+            class="icons"
+          />Assignments
+        </li></a>
+
+        <a href=""><li>
+          <img
+            src="../assets/design-assets/icons/exam.png"
+            class="icons"
+          />Exams
+        </li></a>
+
+        <a href="http://127.0.0.1:5500/src/instructor/grades.html"><li>
+          <img
+            src="../assets/design-assets/icons/trophy.png"
+            class="icons"
+          />Grades
+        </li></a>
+        <a href=""><li>
+          <img
+            src="../assets/design-assets/icons/progress.png"
+            class="icons"
+          />Student progress
+        </li></a>
+         <a href=""><li>
+          <img
+            src="../assets/design-assets/icons/chat.png"
+            class="icons"
+          />Questions
+        </li></a>
+
+        
+        <a href=""><li>
+          <img
+            src="../assets/design-assets/icons/megaphone.png"
+            class="icons"
+          />Announcements
+        </li></a>
+        <a href=""><li>
+          <img
+            src="../assets/design-assets/icons/profile.png"
+            class="icons"
+          />Profile
+        </li></a>
+        <!-- logout btn -->
+        <li>
+          <button id="logout">
+            <img
+              src="../assets/design-assets/icons/shield.png"
+              class="icons"
+            />Log out
+          </button>
+        </li>
+      </ul>
+    </aside>
+
+    <main>
+      <ul id="mainheader">
+        <li>
+          <h3>Introduction to JavaScript</h3>
+          <p>3 modules.12lessons pubblished</p>
+        </li>
+        <li>
+            <img src="../assets/design-assets/icons/bell.png" class="note" />
+        </li>
+        <li id="stdImg">
+          <img src="../assets/design-assets/icons/profile.png" class="icons" />
+        </li>
+        <li>
+          <h5>Mona Adel</h5>
+          <p>Instructor</p>
+        </li>
+      </ul>
+
+      <ul id="selec">
+        <li>Content</li>
+        <li>Assignments</li>
+        <li>Exams</li>
+        <li>Students</li>
+        <li>Announcements</li>
+      </ul>
+      </ul>
+<!-- content -->
+     <div class="content-all">
+          <div class="column1">
+            <div class="module1">
+                <div class="module-header">
+                    <div>
+                        <span class="module-span"> Module 1</span>
+                        <strong>Getting started</strong>
+                        <small>.4 lessions</small>
+                    </div>
+                    <div class="module-actions">
+                        <button>&uarr;</button>
+                        <button>&darr;</button>
+                        <button>Edit</button>
+                    </div>
+                </div>
+                <div class="lessons">
+                    <div class="lesson">
+                        <div class="lesson-info">
+                            <div>
+                                <img src="../assets/design-assets/icons/book.png" alt="">
+                                <strong>What is javascript</strong><br>
+                                <small>video .12 min</small>
+                            </div>
+                        </div>
+                        <div class="lesson-action">
+                            <span class="video">Video</span>
+                            <button id="edit-btn">Edit</button>
+                            <button id="delete-btn">Delete</button>
+                        </div>
+                    </div>
+                    <!---hh-->
+                     <div class="lesson">
+                        <div class="lesson-info">
+                            <div>
+                                <img src="../assets/design-assets/icons/assignment.png" alt="">
+                                <strong>Variables and types</strong>
+                                <br>
+                                <small>text .8 min</small>
+                            </div>
+                        </div>
+                        <div class="lesson-action">
+                            <span class="text">Text</span>
+                            <button id="edit-btn">Edit</button>
+                            <button id="delete-btn">Delete</button>
+                        </div>
+                    </div>
+                     <!---hh-->
+                     <div class="lesson">
+                        <div class="lesson-info">
+                            <div>
+                                <img src="../assets/design-assets/icons/video.png" alt="">
+                                <strong>Practice: your first script</strong><br>
+                                <small>PDF .15 min</small>
+                            </div>
+                        </div>
+                        <div class="lesson-action">
+                            <span class="pdf">PDF</span>
+                            <button id="edit-btn">Edit</button>
+                            <button id="delete-btn">Delete</button>
+                        </div>
+                    </div>
+<!---hh-->
+                     <div class="lesson">
+                        <div class="lesson-info">
+                            <div>
+                                <img src="../assets/design-assets/icons/book.png" alt="">
+                                <strong>Operations and expressions</strong>
+                                <small>video .12 min</small>
+
+                            </div>
+                        </div>
+                        <div class="lesson-action">
+                            <span class="video">Video</span>
+                            <button id="edit-btn">Edit</button>
+                            <button id="delete-btn">Delete</button>
+                        </div>
+                    </div>
+                </div>
+
+               <button class="add-lesson"> + Add Lesson</button>
+            </div>
+
+
+            <div class="module2-3">
+               <div class="module-header">
+                    <div>
+                        <span class="module-span"> Module 2</span>
+                        <strong>Functions and scope</strong>
+                        <small>.4 lessions</small>
+                    </div>
+                    <div class="module-actions">
+                        <button>&uarr;</button>
+                        <button>&darr;</button>
+                        <button>Edit</button>
+                    </div>
+                </div>
+                <button class="show-lesson"> Show Lesson</button>
+            </div>
+            <!-- last module -->
+              <div class="module2-3">
+               <div class="module-header">
+                    <div>
+                        <span class="module-span"> Module 3</span>
+                        <strong>Working with the Dom</strong>
+                        <small>.4 lessions</small>
+                    </div>
+                    <div class="module-actions">
+                        <button>&uarr;</button>
+                        <button>&darr;</button>
+                        <button>Edit</button>
+                    </div>
+                </div>
+                <button class="show-lesson"> Show Lesson</button>
+            </div> 
+            <button class="add-module">+ Add Module</button>
+        </div>
+    <div class="column2">
+        <div class="lesson-form">
+
+        <h3> <img
+            src="../assets/design-assets/icons/idea.png"
+            class="icons" width="25px" height="25px"
+          /> Add lesson</h3>
+
+        <form id="lessonForm">
+
+            <label>Module</label>
+            <select id="moduleSelect">
+                <option>Module 1 · Getting started</option>
+                <option>Module 2 · Functions and scope</option>
+                <option>Module 3 · Working with the DOM</option>
+            </select>
+
+            <label>Lesson title</label>
+            <input type="text" id="lessonTitle" placeholder="Enter lesson title" required>
+
+            <label>Video URL</label>
+            <input type="text" id="videoUrl" placeholder="https://youtube.com/watch?v=...">
+
+            <label>PDF URL</label>
+            <input type="text" id="pdfUrl" placeholder="https://drive.google.com/...">
+
+            <div class="form-row">
+                <div>
+                    <label>Duration (min)</label>
+                    <input type="number" id="duration" value="20">
+                </div>
+
+                <div>
+                    <label>Order</label>
+                    <input type="number" id="order" value="5">
+                </div>
+            </div>
+
+            <label>Text content</label>
+            <textarea id="textContent" placeholder="Write the lesson text or notes for students..."></textarea>
+
+            <div class="form-buttons">
+                <button type="reset" class="cancel-btn">Cancel</button>
+                <button type="submit" class="save-btn">Save lesson</button>
+            </div>
+
+        </form>
+
+    </div>
+
+</div>
+    </div>
+    </main>
+  </body>
+</html>

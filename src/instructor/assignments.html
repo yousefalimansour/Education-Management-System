@@ -1,0 +1,251 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Assignments</title>
+    <link rel="stylesheet" href="../assets/css/instructor.css" />
+</head>
+
+<body>
+
+    <aside>
+        <h3>
+            <img src="../assets/design-assets/icons/cap.png" id="tIcon" /> EduManage
+        </h3>
+
+        <ul id="menu">
+            <li><span>menu</span></li>
+
+            <a href=""><li>
+                <img src="../assets/design-assets/icons/dashboard.png" class="icons" />
+                Dashboard
+            </li></a>
+
+            <a href=""><li>
+                <img src="../assets/design-assets/icons/book.png" class="icons" />
+                My courses
+            </li></a>
+
+            <a href="http://127.0.0.1:5500/src/instructor/course-content.html"><li>
+                <img src="../assets/design-assets/icons/idea.png" class="icons" />
+                Content
+            </li></a>
+
+            <a href="http://127.0.0.1:5500/src/instructor/assignments.html"><li id="selected">
+                <img src="../assets/design-assets/icons/assignment.png" class="icons" />
+                Assignments
+            </li></a>
+
+            <a href=""><li>
+                <img src="../assets/design-assets/icons/exam.png" class="icons" />
+                Exams
+            </li></a>
+
+            <a href="http://127.0.0.1:5500/src/instructor/grades.html"><li>
+                <img src="../assets/design-assets/icons/trophy.png" class="icons" />
+                Grades
+            </li></a>
+
+            <a href=""><li>
+                <img src="../assets/design-assets/icons/progress.png" class="icons" />
+                Student progress
+            </li></a>
+
+            <a href=""><li>
+                <img src="../assets/design-assets/icons/chat.png" class="icons" />
+                Questions
+            </li></a>
+
+            <a href=""><li>
+                <img src="../assets/design-assets/icons/megaphone.png" class="icons" />
+                Announcements
+            </li></a>
+
+            <a href=""><li>
+                <img src="../assets/design-assets/icons/profile.png" class="icons" />
+                Profile
+            </li></a>
+
+            <li>
+                <button id="logout">
+                    <img src="../assets/design-assets/icons/shield.png" class="icons" />
+                    Log out
+                </button>
+            </li>
+        </ul>
+    </aside>
+
+    <main>
+
+        <ul id="mainheader">
+            <li>
+                <h3>Assignments</h3>
+                <p>Students submit text answers or links — no file uploads</p>
+            </li>
+
+            <li>
+                <img src="../assets/design-assets/icons/bell.png" class="note" />
+            </li>
+
+            <li id="stdImg">
+                <img src="../assets/design-assets/icons/profile.png" class="icons" />
+            </li>
+
+            <li>
+                <h5>Mona Adel</h5>
+                <p>Instructor</p>
+            </li>
+        </ul>
+
+        <div class="assignments-content">
+
+            <div class="assignments-list">
+
+                <div class="assignment-table">
+
+                    <div class="assignment-table-header">
+                        <span>Assignment</span>
+                        <span>Deadline</span>
+                        <span>Submitted</span>
+                        <span>Status</span>
+                        <span></span>
+                    </div>
+
+                    <div class="assignment-item">
+
+                        <div class="assignment-info">
+                            <img src="../assets/design-assets/icons/assignment.png" class="icons" />
+
+                            <div>
+                                <strong>Build a to-do app</strong>
+                                <small>Introduction to JavaScript · Max grade 100</small>
+                            </div>
+                        </div>
+
+                        <span>Dec 28, 23:59</span>
+                        <span>22 / 30</span>
+                        <span class="status open">Open</span>
+                        <button class="grade-btn">Grade</button>
+
+                    </div>
+
+                    <div class="assignment-item">
+
+                        <div class="assignment-info">
+                            <img src="../assets/design-assets/icons/assignment.png" class="icons" />
+
+                            <div>
+                                <strong>Variables quiz</strong>
+                                <small>Introduction to JavaScript · Max grade 10</small>
+                            </div>
+                        </div>
+
+                        <span>Dec 10, 23:59</span>
+                        <span>29 / 30</span>
+                        <span class="status closed">Closed</span>
+                        <button class="grade-btn">Grade</button>
+
+                    </div>
+
+                    <div class="assignment-item">
+
+                        <div class="assignment-info">
+                            <img src="../assets/design-assets/icons/assignment.png" class="icons" />
+
+                            <div>
+                                <strong>SQL joins practice</strong>
+                                <small>Intro to Databases · Max grade 50</small>
+                            </div>
+                        </div>
+
+                        <span>Jan 04, 23:59</span>
+                        <span>8 / 30</span>
+                        <span class="status open">Open</span>
+                        <button class="grade-btn">Grade</button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="assignment-form">
+
+                <h3>
+                    <img src="../assets/design-assets/icons/assignment.png" class="icons" />
+                    New assignment
+                </h3>
+
+                <form id="assignmentForm">
+
+                    <label for="course">Course</label>
+
+                    <select id="course">
+                        <option>Introduction to JavaScript</option>
+                        <option>HTML and CSS</option>
+                        <option>Introduction to Databases</option>
+                    </select>
+
+                    <label for="assignmentTitle">Title</label>
+
+                    <input
+                        type="text"
+                        id="assignmentTitle"
+                        placeholder="Enter assignment title"
+                        required
+                    />
+
+                    <label for="instructions">Instructions</label>
+
+                    <textarea
+                        id="instructions"
+                        placeholder="Write assignment instructions..."
+                    ></textarea>
+
+                    <div class="form-row">
+
+                        <div>
+                            <label for="deadline">Deadline</label>
+                            <input
+                                type="text"
+                                id="deadline"
+                                placeholder="Jan 15, 2027 · 23:59"
+                            />
+                        </div>
+
+                        <div>
+                            <label for="maxGrade">Max grade</label>
+                            <input
+                                type="number"
+                                id="maxGrade"
+                                value="100"
+                            />
+                        </div>
+
+                    </div>
+
+                    <label for="resourceLinks">Resource links</label>
+
+                    <input
+                        type="url"
+                        id="resourceLinks"
+                        placeholder="https://developer.mozilla.org/..."
+                    />
+
+                    <div class="form-buttons">
+                        <button type="reset" class="cancel-btn">Cancel</button>
+                        <button type="submit" class="save-btn">Publish assignment</button>
+                    </div>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </main>
+
+</body>
+</html>

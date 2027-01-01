@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="../assets/css/st-exam.css" />
+    <title>Exam</title>
+    </head>
+
+  <body>
+    <header class="theader">
+        <div class="part1">
+         <h3>
+          <img src="../assets/design-assets/icons/cap.png" id="tIcon" /> EduManage
+         </h3>
+      </div>
+      <div class="part2" >
+           <h3>Midterm quiz . JavaScript basics</h3>
+            <p>Introduction to JavaScript </p>
+      </div>
+      <div class="part3">
+       <div class="timer-card">
+         <span class="timer-icon">⏱️</span>
+         <span class="timer-display">12:34</span>
+         <span class="timer-caption">left</span>
+        </div>
+
+     
+        <button  class="primary-btn">submit exam</button>
+      </div>
+    </header>
+   <main>
+
+    <div class="exam-notice">
+
+        <img src="../assets/design-assets/icons/idea.png" class="note">
+
+        <p class="text-caption">
+            3 questions. 6 marks. Answers are kept while you work,
+            and the exam submits by itself when the timer ends.
+        </p>
+
+    </div>
+
+    <div id="questions-container">
+
+        <!-- Question 1 -->
+        <div class="question-card">
+
+            <p class="question-title">
+                Which keyword declares a variable in JavaScript?
+            </p>
+
+            <div class="options">
+
+                <label class="option">
+                    <input type="radio" name="question1" value="var">
+                    <span>var</span>
+                </label>
+
+                <label class="option">
+                    <input type="radio" name="question1" value="define">
+                    <span>define</span>
+                </label>
+
+                <label class="option">
+                    <input type="radio" name="question1" value="int">
+                    <span>int</span>
+                </label>
+
+                <label class="option">
+                    <input type="radio" name="question1" value="variable">
+                    <span>variable</span>
+                </label>
+
+            </div>
+        </div>
+
+        <!-- Question 2 -->
+        <div class="question-card">
+
+            <p class="question-title">
+                Which keyword declares a constant in JavaScript?
+            </p>
+
+            <div class="options">
+
+                <label class="option">
+                    <input type="radio" name="question2" value="let">
+                    <span>let</span>
+                </label>
+
+                <label class="option">
+                    <input type="radio" name="question2" value="var">
+                    <span>var</span>
+                </label>
+
+                <label class="option">
+                    <input type="radio" name="question2" value="const">
+                    <span>const</span>
+                </label>
+
+                <label class="option">
+                    <input type="radio" name="question2" value="static">
+                    <span>static</span>
+                </label>
+
+            </div>
+        </div>
+
+        <!-- Question 3 -->
+        <div class="question-card">
+
+            <p class="question-title">
+                Arrays in JavaScript can hold values of different types.
+            </p>
+
+            <div class="options">
+
+                <label class="option">
+                    <input type="radio" name="question3" value="true">
+                    <span>True</span>
+                </label>
+
+                <label class="option">
+                    <input type="radio" name="question3" value="false">
+                    <span>False</span>
+                </label>
+
+            </div>
+        </div>
+
+    </div>
+
+</main>
+
+  </body>
+</html>

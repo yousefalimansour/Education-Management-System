@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Backup - EduManage</title>
+    <link rel="stylesheet" href="../assets/css/global.css">
+    <link rel="stylesheet" href="../assets/css/shared.css">
+</head>
+<body>
+    <div class="main">
+        <header class="topbar">
+            <div>
+                <h1 class="text-h1">Backup &amp; restore</h1>
+                <p class="text-caption">Save all app data to a file, or load it back</p>
+            </div>
+            <div class="topbar-user">
+                <a href="../student/notifications.html" class="topbar-bell">
+                    <img src="../assets/design-assets/icons/bell.png" alt="">
+                </a>
+                <span class="avatar">YM</span>
+                <div>
+                    <p class="text-body-strong">Yousef mansour</p>
+                    <p class="text-caption">Admin</p>
+                </div>
+            </div>
+        </header>
+
+    <main class="page-content backup-page">
+        <div class="backup-actions">
+        <section class="card backup-card">
+            <img src="../assets/design-assets/icons/backup.png" alt="">
+            <h2 class="text-h2">Export backup</h2>
+            <p class="text-caption">Downloads every localStorage key as one JSON file</p>
+
+            <button type="button" class="primary-btn" id="download">Download backup (.json)</button>
+            <p class="text-caption">Last backup: Dec 20, 2026 . 18:42</p>
+        </section>
+
+        <section class="card backup-card">
+            <img src="../assets/design-assets/icons/clipboard.png" alt="">
+            <h2 class="text-h2">Restore from file</h2>
+
+            <label class="backup-drop" for="restore-file">
+                <span class="text-body-strong">Choose a .json backup file</span>
+                <span class="text-caption">or drop it here</span>
+            </label>
+            <input type="file" id="restore-file" accept=".json">
+
+            <p class="backup-warning">
+                Restoring replaces all current data.
+                Make sure you have a fresh backup first.
+            </p>
+            <label class="backup-confirm">
+                <input type="checkbox" id="restore-confirm">
+                I understand
+            </label>
+            <button type="button" class="danger-btn" id="restore-btn" disabled>Restore data</button>
+        </section>
+        </div>
+
+        <section class="card backup-card">
+            <h2 class="text-h2">What is stored</h2>
+            <table class="backup-table">
+                <thead>
+                    <tr>
+                        <th>Key</th>
+                        <th>Items</th>
+                    </tr>
+                </thead>
+                <tbody id="stored-keys">
+                    <tr><td>users</td><td>24</td></tr>
+                    <tr><td>courses</td><td>8</td></tr>
+                    <tr><td>enrollments</td><td>61</td></tr>
+                    <tr><td>announcements</td><td>3</td></tr>
+                </tbody>
+            </table>
+        </section>
+    </main>
+    </div>
+</body>
+</html>

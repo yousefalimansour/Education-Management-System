@@ -5,7 +5,7 @@ body {
 }
 .text-caption{
   color: var(--green-mute);
-  margin-top: 3px;
+  margin: 5px 0px;
 }
 .text-body-strong{
   color: var(--green-dark);
@@ -132,32 +132,37 @@ main {
   background-color: var(--snow);
   border-radius: 15px;
   padding: 6px 10px;
+  cursor: pointer;
 }
 #selec li:first-child {
   border-radius: 5px;
   padding: 8px;
   color: var(--green-mute);
 }
-#selec li:last-child {
+
+.catHead{
+  display: flex;
+}
+.catHead button{
   margin-left: auto;
   border-radius: 10px;
   padding: 0px;
-
+  background-color: var(--snow);
 }
-#selec #all{
+#selec .seleItem{
   background: var(--hunter-green);
   color: var(--snow);
 }
 #newest {
   width: 99px;
   height: 40px;
-  border: none;
-  background-color: transparent;
+  border: 1px solid var(--beige-deep);
+  margin-top: 15px;
 }
 /* design of courses */
 #courses {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%,240px), 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
   gap: 12px;
 }
 .cItem {
@@ -190,10 +195,17 @@ main {
   margin: 0px 100px;
   background-color: var(--green-soft);
   border-radius: 8px;
+  text-align: center;
+  align-content: center;
+}
+#courses .imgback{
+  text-align: center;
 }
 
-h2,h1{
-  margin: 10px 0px;
+#courses h2,
+#courses h1{
+  margin: 15px 0px;
+  color: var(--green-dark);
 }
 
 /* crs details */

@@ -10,72 +10,7 @@
 
 <body>
 
-    <aside>
-        <h3>
-            <img src="../assets/design-assets/icons/cap.png" id="tIcon" /> EduManage
-        </h3>
-
-        <ul id="menu">
-            <li><span>menu</span></li>
-
-            <a href=""><li>
-                <img src="../assets/design-assets/icons/dashboard.png" class="icons" />
-                Dashboard
-            </li></a>
-
-            <a href=""><li>
-                <img src="../assets/design-assets/icons/book.png" class="icons" />
-                My courses
-            </li></a>
-
-            <a href="http://127.0.0.1:5500/src/instructor/course-content.html"><li>
-                <img src="../assets/design-assets/icons/idea.png" class="icons" />
-                Content
-            </li></a>
-
-            <a href="http://127.0.0.1:5500/src/instructor/assignments.html"><li id="selected">
-                <img src="../assets/design-assets/icons/assignment.png" class="icons" />
-                Assignments
-            </li></a>
-
-            <a href=""><li>
-                <img src="../assets/design-assets/icons/exam.png" class="icons" />
-                Exams
-            </li></a>
-
-            <a href="http://127.0.0.1:5500/src/instructor/grades.html"><li>
-                <img src="../assets/design-assets/icons/trophy.png" class="icons" />
-                Grades
-            </li></a>
-
-            <a href=""><li>
-                <img src="../assets/design-assets/icons/progress.png" class="icons" />
-                Student progress
-            </li></a>
-
-            <a href=""><li>
-                <img src="../assets/design-assets/icons/chat.png" class="icons" />
-                Questions
-            </li></a>
-
-            <a href=""><li>
-                <img src="../assets/design-assets/icons/megaphone.png" class="icons" />
-                Announcements
-            </li></a>
-
-            <a href=""><li>
-                <img src="../assets/design-assets/icons/profile.png" class="icons" />
-                Profile
-            </li></a>
-
-            <li>
-                <button id="logout">
-                    <img src="../assets/design-assets/icons/shield.png" class="icons" />
-                    Log out
-                </button>
-            </li>
-        </ul>
-    </aside>
+    <aside class="sidebar" id="sidebar"></aside>
 
     <main>
 
@@ -90,12 +25,12 @@
             </li>
 
             <li id="stdImg">
-                <img src="../assets/design-assets/icons/profile.png" class="icons" />
+                <span class="topbar-initials" id="topbar-avatar"></span>
             </li>
 
             <li>
-                <h5>Mona Adel</h5>
-                <p>Instructor</p>
+                <h5 id="topbar-name">Mona Adel</h5>
+                <p id="topbar-role">Instructor</p>
             </li>
         </ul>
 
@@ -247,5 +182,8 @@
 
     </main>
 
+    <script src="../assets/js/storage.js"></script>
+    <script src="../assets/js/layout.js"></script>
+    <script>loadLayout('instructor');</script>
 </body>
 </html>

@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Grades </title>
+    <link rel="stylesheet" href="../assets/css/instructor.css" />
+</head>
+<body>
+       <aside>
+      <h3>
+        <img src="../assets/design-assets/icons/cap.png" id="tIcon" /> EduManage
+      </h3>
+
+      <ul id="menu">
+        <li><span>menu</span></li>
+
+        <a href="http://127.0.0.1:5500/src/student/dashboard.html"><li>
+          <img
+            src="../assets/design-assets/icons/dashboard.png"
+            class="icons"
+          />Dashboard
+        </li></a>
+
+        <a href="http://127.0.0.1:5500/src/student/course-catalog.html"><li id="selected">
+          <img
+            src="../assets/design-assets/icons/cap.png"
+            class="icons"
+          />Course catalog
+        </li></a>
+
+       <a href=""><li>
+          <img src="../assets/design-assets/icons/book.png" class="icons" />My
+          courses
+        </li></a> 
+
+        <a href="http://127.0.0.1:5500/src/student/assignments.html"><li>
+          <img
+            src="../assets/design-assets/icons/assignment.png"
+            class="icons"
+          />Assignments
+        </li></a>
+
+        <a href="http://127.0.0.1:5500/src/student/exams.html"><li>
+          <img
+            src="../assets/design-assets/icons/exam.png"
+            class="icons"
+          />Exams
+        </li></a>
+
+        <a href="http://127.0.0.1:5500/src/student/grades.html"><li>
+          <img
+            src="../assets/design-assets/icons/trophy.png"
+            class="icons"
+          />Grades
+        </li></a>
+
+        <a href="http://127.0.0.1:5500/src/student/certificates.html"><li>
+          <img
+            src="../assets/design-assets/icons/certificate.png"
+            class="icons"
+          />Certificates
+        </li></a>
+        <a href="http://127.0.0.1:5500/src/student/notifications.html"><li>
+          <img
+            src="../assets/design-assets/icons/bell.png"
+            class="icons"
+          />Notifications
+        </li></a>
+        <a href=""><li>
+          <img
+            src="../assets/design-assets/icons/profile.png"
+            class="icons"
+          />Profile
+        </li></a>
+        <!-- logout btn -->
+        <li>
+          <button id="logout">
+            <img
+              src="../assets/design-assets/icons/shield.png"
+              class="icons"
+            />Log out
+          </button>
+        </li>
+      </ul>
+    </aside>
+
+  <main>   
+   <header id="ins_mainheader">
+     <div>
+       <h2>Grades</h2>
+      <p>Only published grades are shown</p>
+      </div>
+      <div  class="instructor-info">
+        <div>
+          <img src="../assets/design-assets/icons/bell.png" class="icons" />
+         </div>
+         <div id="stdImg">
+          <img src="../assets/design-assets/icons/profile.png" class="icons" />
+         </div>
+        <div>
+          <h5>sara ahmed</h5>
+          <p>student</p>
+         </div>
+
+       </div>
+
+   </header>
+   <div class="detail-header">
+      <div class="result-details">
+        <div>
+          <img src="../assets/design-assets/icons/book.png" class="note" />
+         </div>
+         <h2>
+            Introduction to JavaScript
+         </h2>
+         <p>42%</p>
+         <p>5/12 lessons. 3/4assignments.exam:passed</p>
+      </div>
+     
+      
+      <div class="result-details">
+        <div>
+          <img src="../assets/design-assets/icons/idea.png" class="note" />
+         </div>
+         <h2>
+            UI Design Basics
+         </h2>
+         <p>65%</p>
+         <p>7/10 lessons.2/3 assignments.exam:upcoming</p>
+       </div>
+     
+
+      <div class="result-details">
+        <div>
+          <img src="../assets/design-assets/icons/progress.png" class="note" />
+         </div>
+         <h2>
+            Python for Data
+         </h2>
+         <p>100%</p>
+         <p>14/14 lessons . 4/4 assignments. exam:passed </p>
+       </div>
+     
+      
+
+    </div>
+
+   <div class="attempts-container">
+        <div class="tabs">
+           
+            <button class="tab active">All</button>
+            <button class="tab ">Assignments</button>
+            <button class="tab ">Exams</button>
+        </div>
+        <div class="st-table-header">
+            <div>Course</div>
+            <div>Item</div>
+            <div>Type</div>
+            <div>Score</div>
+            <div>Percentage</div>
+            <div>Feedback</div>
+            <div>Date</div>
+        </div>
+
+        <div class="table-body">
+            <div class="st-one-row">
+                <p>introduction to JavaScript</p>
+                <p>Variable quiz</p>
+                <p class="active-badge badge">Assignment</p>
+                <p>9/10</p>
+                <p>90%</p>
+                <p>typeof null is "object"</p>
+                <p>Dec 12</p>
+            </div>
+             <div class="st-one-row">
+                <p>introduction to JavaScript</p>
+                <p>Midterm quiz</p>
+                <p class="active-badge badge">Exam</p>
+                <p>5/6</p>
+                <p>83%</p>
+                <p>--</p>
+                <p>jan 13</p>
+            </div>
+             <div class="st-one-row">
+               <p>UI Design Basics</p>
+                <p>Color theory task</p>
+                <p class="active-badge badge">Assignment</p>
+                <p>78/100</p>
+                <p>78%</p>
+                <p>Improve contrast</p>
+                 <p>Dec 15</p>
+            </div>
+             <div class="st-one-row">
+                <p>Python for data</p>
+                <p>Pandas basics</p>
+                <p class="active-badge badge">Exam</p>
+                <p>17/20</p>
+                <p>85%</p>
+                <p>--</p>
+                <p>Nov 30</p>
+            </div>
+        </div>
+
+
+
+    </div>
+  </main>
+ </body>
+</html>

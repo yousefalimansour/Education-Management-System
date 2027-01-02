@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Certificates</title>
+    <link rel="stylesheet" href="../assets/css/student.css" />
+    <style>
+        .certificates-container {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    padding: 20px;
+}
+
+
+.certificates_name {
+    background-color: var(--snow);
+    width: 450px;
+    padding: 15px;
+    border-radius: 15px;
+}
+
+.certificates_name > div {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.certificates_name img {
+    width: 35px;
+    height: 35px;
+}
+
+.certificates_name button {
+    margin-left: auto;
+    font-size: 12px;
+}
+
+ p {
+    font-size: 15px;
+    margin: 5px;
+    font: bold;
+    color: grey;
+}
+.certificates_name p {
+    font-size: 12px;
+}
+
+.cer_details {
+    flex: 1;
+}
+
+.certificate {
+    background-color: var(--snow);
+    border: 2px solid var(--hunter-green);
+    border-radius: 10px;
+    padding: 40px;
+    text-align: center;
+}
+
+.certificate img {
+    width: 70px;
+    height: 70px;
+}
+
+.certificate h2 {
+    font-size: 32px;
+    margin: 15px 0;
+}
+
+.certificate h3 {
+    font-size: 26px;
+    margin: 15px 0;
+}
+
+.certificate h5 {
+    font-size: 16px;
+    margin: 10px 0;
+}
+
+
+
+.certificate > div:last-child {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 25px;
+}
+
+
+.btn-loc {
+    text-align: right;
+    margin-top: 10px;
+}
+
+.print {
+   
+    padding: 10px 15px;
+}
+    </style>
+  </head>
+  <body>
+    <aside>
+      <h3>
+        <img src="../assets/design-assets/icons/cap.png" id="tIcon" /> EduManage
+      </h3>
+
+      <ul id="menu">
+        <li><span>menu</span></li>
+
+        <a href="http://127.0.0.1:5500/src/student/dashboard.html"><li>
+          <img
+            src="../assets/design-assets/icons/dashboard.png"
+            class="icons"
+          />Dashboard
+        </li></a>
+
+        <a href="http://127.0.0.1:5500/src/student/course-catalog.html"><li id="selected">
+          <img
+            src="../assets/design-assets/icons/cap.png"
+            class="icons"
+          />Course catalog
+        </li></a>
+
+       <a href=""><li>
+          <img src="../assets/design-assets/icons/book.png" class="icons" />My
+          courses
+        </li></a> 
+
+        <a href="http://127.0.0.1:5500/src/student/assignments.html"><li>
+          <img
+            src="../assets/design-assets/icons/assignment.png"
+            class="icons"
+          />Assignments
+        </li></a>
+
+        <a href="http://127.0.0.1:5500/src/student/exams.html"><li>
+          <img
+            src="../assets/design-assets/icons/exam.png"
+            class="icons"
+          />Exams
+        </li></a>
+
+        <a href="http://127.0.0.1:5500/src/student/grades.html"><li>
+          <img
+            src="../assets/design-assets/icons/trophy.png"
+            class="icons"
+          />Grades
+        </li></a>
+
+        <a href="http://127.0.0.1:5500/src/student/certificates.html"><li>
+          <img
+            src="../assets/design-assets/icons/certificate.png"
+            class="icons"
+          />Certificates
+        </li></a>
+        <a href="http://127.0.0.1:5500/src/student/notifications.html"><li>
+          <img
+            src="../assets/design-assets/icons/bell.png"
+            class="icons"
+          />Notifications
+        </li></a>
+        <a href=""><li>
+          <img
+            src="../assets/design-assets/icons/profile.png"
+            class="icons"
+          />Profile
+        </li></a>
+        <!-- logout btn -->
+        <li>
+          <button id="logout">
+            <img
+              src="../assets/design-assets/icons/shield.png"
+              class="icons"
+            />Log out
+          </button>
+        </li>
+      </ul>
+    </aside>
+
+    <main>
+      <ul id="mainheader">
+        <li>
+          <h2>Certificates</h2>
+          <p>available after you complete a course and the admi approves</p>
+        </li>
+        <li>
+            <img src="../assets/design-assets/icons/bell.png" class="note" />
+        </li>
+        <li id="stdImg">
+          <img src="../assets/design-assets/icons/profile.png" class="icons" />
+        </li>
+        <li>
+          <h5>sara Ahmed</h5>
+          <p>student</p>
+         </li>
+        </ul>
+     <div class="certificates-container">
+        <div class="certificates_name">
+           <h3>My certificates</h3>
+               <div>
+                <div> 
+                    <img src="../assets/design-assets/icons/certificate.png" id="tIcon" /> 
+                 </div>
+                 <div>
+                    <h3>
+                        python for data
+                    </h3>
+                    <p>Approved Dec20,2026</p>
+
+                 </div>
+                 <button>view & print</button>
+               </div>
+
+                 <div>
+                <div> 
+                    <img src="../assets/design-assets/icons/certificate.png" id="tIcon" /> 
+                 </div>
+                 <div>
+                    <h3>
+                        intro to databases
+                    </h3>
+                    <p>Requested Dec21,2026 . waiting for admin</p>
+
+                 </div>
+                 <button class="pending-badge">Requested</button>
+               </div>
+
+        </div>
+        <div class="cer_details">
+            <div class="certificate">
+               <div>
+                 <img src="../assets/design-assets/icons/cap.png" id="tIcon" />
+                 <p>EduManage</p>
+               </div>
+               <div>
+                <h2>certificate of completion</h2>
+                <p>the certificate that </p>
+                <h3>Sara Ahmed </h3>
+                <p>has successfully completed the course</p>
+                <h5>Python for data</h5>
+               </div>
+               <div>
+                <div>
+                    <h5>karim hassan</h5>
+                    <p>Instructor</p>
+                </div>
+                <div>
+                    <h5>Dec20 ,2026</h5>
+                    <p>Date</p>
+                </div>
+                <div>
+                    <h5>CERT-2026-0042</h5>
+                    <p>certificate ID</p>
+                </div>
+               </div>
+            </div>
+           <div class="btn-loc">
+            <button class="primary-btn print" >
+                print certificate
+            </button>
+            
+           </div> 
+        </div>
+     </div>
+
+    </main>
+  </body>
+</html>

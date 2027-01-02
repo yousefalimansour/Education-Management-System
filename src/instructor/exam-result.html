@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Midterm quiz.results </title>
+    <link rel="stylesheet" href="../assets/css/instructor.css" />
+</head>
+<body>
+       <aside>
+      <h3>
+        <img src="../assets/design-assets/icons/cap.png" id="tIcon" /> EduManage
+      </h3>
+
+      <ul id="menu">
+        <li><span>menu</span></li>
+
+        <a href="http://127.0.0.1:5500/src/student/dashboard.html"><li>
+          <img
+            src="../assets/design-assets/icons/dashboard.png"
+            class="icons"
+          />Dashboard
+        </li></a>
+
+        <a href="http://127.0.0.1:5500/src/student/course-catalog.html"><li id="selected">
+          <img
+            src="../assets/design-assets/icons/cap.png"
+            class="icons"
+          />Course catalog
+        </li></a>
+
+       <a href=""><li>
+          <img src="../assets/design-assets/icons/book.png" class="icons" />My
+          courses
+        </li></a> 
+
+        <a href="http://127.0.0.1:5500/src/student/assignments.html"><li>
+          <img
+            src="../assets/design-assets/icons/assignment.png"
+            class="icons"
+          />Assignments
+        </li></a>
+
+        <a href="http://127.0.0.1:5500/src/student/exams.html"><li>
+          <img
+            src="../assets/design-assets/icons/exam.png"
+            class="icons"
+          />Exams
+        </li></a>
+
+        <a href="http://127.0.0.1:5500/src/student/grades.html"><li>
+          <img
+            src="../assets/design-assets/icons/trophy.png"
+            class="icons"
+          />Grades
+        </li></a>
+
+        <a href="http://127.0.0.1:5500/src/student/certificates.html"><li>
+          <img
+            src="../assets/design-assets/icons/certificate.png"
+            class="icons"
+          />Certificates
+        </li></a>
+        <a href="http://127.0.0.1:5500/src/student/notifications.html"><li>
+          <img
+            src="../assets/design-assets/icons/bell.png"
+            class="icons"
+          />Notifications
+        </li></a>
+        <a href=""><li>
+          <img
+            src="../assets/design-assets/icons/profile.png"
+            class="icons"
+          />Profile
+        </li></a>
+        <!-- logout btn -->
+        <li>
+          <button id="logout">
+            <img
+              src="../assets/design-assets/icons/shield.png"
+              class="icons"
+            />Log out
+          </button>
+        </li>
+      </ul>
+    </aside>
+
+  <main>   
+   <header id="ins_mainheader">
+     <div>
+       <h2>Midterm quiz.results</h2>
+      <p>intro to JavaScript . students can't see the result until you publish it</p>
+      </div>
+      <div  class="instructor-info">
+        <div>
+          <img src="../assets/design-assets/icons/bell.png" class="icons" />
+         </div>
+         <div id="stdImg">
+          <img src="../assets/design-assets/icons/profile.png" class="icons" />
+         </div>
+        <div>
+          <h5>Mariam ElAmrity</h5>
+          <p>Instructor</p>
+         </div>
+
+       </div>
+
+   </header>
+   <div class="detail-header">
+      <div class="result-details">
+        <div>
+          <img src="../assets/design-assets/icons/clipboard.png" class="note" />
+         </div>
+         <h1>
+            26/30
+         </h1>
+         <p>Attempts</p>
+         <p>4 not taken</p>
+      </div>
+     
+      
+      <div class="result-details">
+        <div>
+          <img src="../assets/design-assets/icons/progress.png" class="note" />
+         </div>
+         <h1>
+            78%
+         </h1>
+         <p>Average score</p>
+         <p>Hieghest 100%</p>
+       </div>
+     
+
+      <div class="result-details">
+        <div>
+          <img src="../assets/design-assets/icons/approved.png" class="note" />
+         </div>
+         <h1>
+            22
+         </h1>
+         <p>passed</p>
+         <p>pass mark 50%</p>
+       </div>
+     
+       <div class="result-details">
+        <div>
+          <img src="../assets/design-assets/icons/shield.png" class="note" />
+         </div>
+         <h1>
+            Hidden
+         </h1>
+         <p>Results</p>
+         <p>not published yet</p>
+       </div>
+
+    </div>
+
+   <div class="attempts-container">
+        <div class="header-table">
+            <h3>Attempts</h3>
+            <div class="header-actions">
+              <button class="secondary-btn export">Export</button>
+              <button class="primary-btn publish">publish results</button>
+            </div>
+        </div>
+        <div class="table-header">
+            <div>Student</div>
+            <div>Score</div>
+            <div>Percentage</div>
+            <div>Status</div>
+            <div>Submitted</div>
+        </div>
+
+        <div class="table-body">
+            <div class="one-row">
+                <p>sara ahmed</p>
+                <p>5/6</p>
+                <p>83%</p>
+                <p class="active-badge badge">passed</p>
+                <p>jan 10.10:41</p>
+            </div>
+             <div class="one-row">
+                <p>ali ahmed</p>
+                <p>6/6</p>
+                <p>100%</p>
+                <p class="active-badge badge">passed</p>
+                <p>Dec 12.1:41</p>
+            </div>
+             <div class="one-row">
+                <p>ahmed ali</p>
+                <p>4/6</p>
+                <p>66%</p>
+                <p class="active-badge badge">passed</p>
+                <p>jan 10.10:41</p>
+            </div>
+             <div class="one-row">
+                <p>laila ahmed</p>
+                <p>3/6</p>
+                <p>50%</p>
+                <p class="rejected-badge">faild</p>
+                <p>feb 2.2:41</p>
+            </div>
+        </div>
+
+
+
+    </div>
+  </main>
+ </body>
+</html>

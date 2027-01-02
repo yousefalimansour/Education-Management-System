@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="../assets/css/st-exams.css" />
+    <title>Exam Result</title>
+    <style>
+      
+
+    .container {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    min-height: 100vh;
+    gap: 25px;
+  }
+
+   .result {
+    background-color: var(--snow);
+    width: 300px;
+    padding: 25px;
+    margin: 0;
+    text-align: center;
+    border-radius: 15px;
+   }   
+        .result img {
+        width: 75px;
+         height: 75px;
+         }
+
+       .result h1 {
+        margin: 15px 0;
+         }
+
+       .result p {
+        margin: 8px 0;
+         }
+
+      .result button {
+       width: 100%;
+       margin-top: 12px;
+       }
+    </style>
+    </head>
+
+  <body>
+   <div class="container">
+    <div class="result">
+       <h3>
+          <img src="../assets/design-assets/icons/trophy.png" id="tIcon" /> 
+          </h3>
+          <h1 class="text-h1">Exam Submitted</h1>
+          <p class="text-number">5/6</p>
+          <span class="badge active-badge">Passed</span>
+          <span class="badge inactive-badge">83%</span>
+          <p class="text-caption">Results are shown , becouse your instructor publishesd them .</p>
+          <button class="primary-btn"onclick ="window.location.href='/src/student/dashboard.html'">
+           Back to Dashboard
+          </button>
+    </div>
+    
+    <div class="result">
+        <h3>
+          <img src="../assets/design-assets/icons/timer.png" id="tIcon" /> 
+         </h3>
+         <h1 class="text-h1">Exam Submitted</h1>
+          
+         <p class="text-body">
+            Your aswers are saved. Results will appear here after your instructor publish them .
+         </p>
+          <span class="badge pending-badge">
+          Results not published yet
+           </span>
+         <button class="secondary-btn"onclick ="window.location.href='/src/student/dashboard.html'">
+           Back to Dashboard
+         </button>
+
+     </div>
+
+   </div>
+  </body>
+</html>
